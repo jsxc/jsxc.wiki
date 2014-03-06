@@ -1,4 +1,4 @@
-**Under construction!**
+This manual guides throw the installation and configuration of ejabberd as xmpp server without an ldap server.
 
 All settings are tested under Ubuntu 12.04 with Apache 2.2.*.
 
@@ -17,7 +17,7 @@ sudo mv ejabberd_check_oc.php /etc/ejabberd/
 sudo chown ejabberd:ejabberd /etc/ejabberd/ejabberd_check_oc.php
 sudo chmod +x ejabberd_check_oc.php
 ```
-Now change the authentication method from internal to our external script:
+Now change the authentication method from internal to our external script and activate bosh:
 ```
 vim /etc/ejabberd/ejabberd.cfg
 ```
@@ -39,6 +39,18 @@ vim /etc/ejabberd/ejabberd.cfg
 %%
 {auth_method, external}.
 {extauth_program, "/etc/ejabberd/ejabberd_check_oc.php"}.
+```
+Add <code>mod_http_bind</code> to the modules section:
+```
+%%%   =======
+%%%   MODULES
+
+%%
+%% Modules enabled in all ejabberd virtual hosts.
+%%
+{modules,
+ [
+  {mod_http_bind, []},
 ```
 Restart ejabberd:
 ```
