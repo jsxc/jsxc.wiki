@@ -1,22 +1,18 @@
-## Prepare system
+### 1) Prepare system
 * [Apache](https://github.com/sualko/jsxc/wiki/Prepare-apache)
 * [Install ejabberd](https://github.com/sualko/jsxc/wiki/Install-ejabberd-(owncloud))
 
-## Get it
-### Stable
-[http://apps.owncloud.com/](http://apps.owncloud.com/content/show.php/JavaScript+XMPP+Chat?content=162257)
-
+### 2) Get it
+**Stable:** [http://apps.owncloud.com/](http://apps.owncloud.com/content/show.php/JavaScript+XMPP+Chat?content=162257)<br />
 Download and extract <code>ojsxc/</code> to your apps directory (e.g. /var/www/owncloud/apps/).
 
-### Development
-[https://github.com/sualko/ojsxc/](https://github.com/sualko/ojsxc/archive/master.zip)
-
+**Development:** [https://github.com/sualko/ojsxc/](https://github.com/sualko/ojsxc/archive/master.zip)<br />
 Download, extract, rename <code>build/</code> to <code>ojsxc/</code> and move it to your apps directory (e.g. /var/www/owncloud/apps/).
 
-## Enable it
+### 3) Enable it
 Go to your owncloud apps page (e.g. http://localhost/owncloud/index.php/settings/apps?installed), select <code>JavaScript XMPP Chat</code> and click on <code>enable</code>.
 
-## Configure it
+### 4) Configure it
 Go to the owncloud admin page:
 
 <dl>
