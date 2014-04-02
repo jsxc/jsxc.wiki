@@ -1,5 +1,13 @@
 This manual guides throw the installation and configuration of ejabberd as xmpp server without an ldap server.
 
+
+***
+
+
+**!!! Warning** *This seems to be <u>unstable</u>! So please don't use it in a productive environment.*
+
+***
+
 All settings are tested under Ubuntu 12.04 with Apache 2.2.*.
 
 Install ejabberd via apt:
