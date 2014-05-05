@@ -1,5 +1,3 @@
-# table of contents
-
 ## General
 - [Prepare apache](https://github.com/sualko/jsxc/wiki/Prepare-apache)
 
