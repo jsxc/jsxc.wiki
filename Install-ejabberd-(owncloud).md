@@ -12,13 +12,16 @@ We need access to the apache document root:
 sudo adduser ejabberd www-data
 sudo chmod -R g+w /var/www/OWNCLOUD_DIR
 ```
-Now copy the <code>auth_ejabberd_oc.php</code> and <code>auth_oc_user.php</code> to <code>/etc/ejabberd/</code> and adjust owner and permission.
+Now copy the <code>auth_ejabberd_oc.php</code> and <code>auth_oc_user.php</code> from [ojsxc](https://github.com/sualko/ojsxc) to <code>/etc/ejabberd/</code> and adjust owner and permission.
 ```
 sudo mv auth_ejabberd_oc.php /etc/ejabberd/
 sudo mv auth_oc_user.php /etc/ejabberd/
+
 cd /etc/ejabberd/
+
 sudo chown ejabberd:ejabberd auth_ejabberd_oc.php
 sudo chown ejabberd:ejabberd auth_oc_user.php
+
 sudo chmod u+x auth_ejabberd_oc.php
 sudo chmod u+x auth_oc_user.php
 ```
