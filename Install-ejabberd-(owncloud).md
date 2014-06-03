@@ -1,13 +1,5 @@
 This manual guides throw the installation and configuration of ejabberd as xmpp server without an ldap server.
 
-
-***
-
-
-**!!! Warning** *This seems to be <u>unstable</u>! So please don't use it in a productive environment.*
-
-***
-
 All settings are tested under Ubuntu 12.04 with Apache 2.2.*.
 
 Install ejabberd via apt:
@@ -20,15 +12,19 @@ We need access to the apache document root:
 sudo adduser ejabberd www-data
 sudo chmod -R g+w /var/www/OWNCLOUD_DIR
 ```
-Now copy the <code>ejabberd_check_oc.php</code> to <code>/etc/ejabberd/</code> and adjust owner and permission.
+Now copy the <code>auth_ejabberd_oc.php</code> and <code>auth_oc_user.php</code> to <code>/etc/ejabberd/</code> and adjust owner and permission.
 ```
-sudo mv ejabberd_check_oc.php /etc/ejabberd/
-sudo chown ejabberd:ejabberd /etc/ejabberd/ejabberd_check_oc.php
-sudo chmod +x ejabberd_check_oc.php
+sudo mv auth_ejabberd_oc.php /etc/ejabberd/
+sudo mv auth_oc_user.php /etc/ejabberd/
+cd /etc/ejabberd/
+sudo chown ejabberd:ejabberd auth_ejabberd_oc.php
+sudo chown ejabberd:ejabberd auth_oc_user.php
+sudo chmod u+x auth_ejabberd_oc.php
+sudo chmod u+x auth_oc_user.php
 ```
 You can check the above with the following:
 ```
-su ejabberd -c /etc/ejabberd/ejabberd_check_oc.php
+su ejabberd -c /etc/ejabberd/auth_ejabberd_oc.php
 ```
 If you see no errors, everything works fine. Abort with Ctrl+C.
 
@@ -72,3 +68,7 @@ Restart ejabberd:
 sudo service ejabberd restart
 ```
 Finished!
+
+__Note:__
+- php errors and authentication failures will be logged to <code>/var/log/ejabberd/oc.log</code>
+- If you enable debugging, the messages will go to <code>/var/log/messages</code>
