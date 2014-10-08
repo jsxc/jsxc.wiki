@@ -1,5 +1,3 @@
-[WIP]
-
 You find a working example at [jsxc/example/](https://github.com/sualko/jsxc/blob/master/example/).
 
 ## 0 Preparation and Requirements
@@ -62,7 +60,6 @@ $(function() {
          pass: '#password'
       },
       logoutElement: $('#logout'),
-      checkFlash: false,
       rosterAppend: 'body',
       root: '/jsxc.example/',
       turnCredentialsPath: 'ajax/getturncredentials.json',
@@ -80,4 +77,33 @@ $(function() {
 });
 ```
 
-[WIP]
+Adjust the values according to your application. For example, if your login form has no id, but his container does, set <code>loginForm.form</code> to <code>#container > form</code>.
+
+## 3 Attach handler
+
+```
+$(document).on('ready.roster.jsxc', function(){
+   $('#content').css('right', $('#jsxc_roster').outerWidth() + parseFloat($('#jsxc_roster').css('right')));
+});
+$(document).on('toggle.roster.jsxc', function(event, state, duration){
+   $('#content').animate({
+      right: ((state === 'shown') ? $('#jsxc_roster').outerWidth() : 0) + 'px'
+   }, duration);
+});
+```
+
+You find more events at [wiki/events](events).
+
+## 4 Customize style
+
+If you don't like the default blue online border, append the following to your <code>css/jsxc.example.css</code>:
+
+```
+.jsxc_online {
+   border-color: green;
+}
+```
+
+## 5 Enjoy
+
+Now you should be ready to go.
