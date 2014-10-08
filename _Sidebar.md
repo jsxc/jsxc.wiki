@@ -1,1 +1,1 @@
-Back to [jsxc.org](www.jsxc.org).
+Back to [jsxc.org](http://www.jsxc.org).
