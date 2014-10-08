@@ -1,6 +1,10 @@
 ## General
 - [Prepare apache](https://github.com/sualko/jsxc/wiki/Prepare-apache)
 
+## JSXC
+- [Install](https://github.com/sualko/jsxc/wiki/Install-jsxc)
+- [Events](https://github.com/sualko/jsxc/wiki/events)
+
 ## Owncloud
 - [Install ojsxc (owncloud)](https://github.com/sualko/jsxc/wiki/Install-ojsxc-(owncloud))
 - [Install ejabberd (owncloud)](https://github.com/sualko/jsxc/wiki/Install-ejabberd-(owncloud))
