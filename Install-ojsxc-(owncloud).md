@@ -6,8 +6,8 @@
 **Stable:** [http://apps.owncloud.com/](http://apps.owncloud.com/content/show.php/JavaScript+XMPP+Chat?content=162257)<br />
 Download and extract <code>ojsxc/</code> to your apps directory (e.g. /var/www/owncloud/apps/).
 
-**Development:** [https://github.com/sualko/ojsxc/](https://github.com/sualko/ojsxc/archive/master.zip)<br />
-Download, extract, rename <code>build/</code> to <code>ojsxc/</code> and move it to your apps directory (e.g. /var/www/owncloud/apps/).
+**Nightly:** [https://github.com/sualko/ojsxc/](https://github.com/sualko/ojsxc/archive/master.zip)<br />
+Download and extract to <code>ojsxc/</code> and move it to your apps directory (e.g. /var/www/owncloud/apps/). **You have to enable owncloud debugging!**
 
 ### 3) Enable it
 Go to your owncloud apps page (e.g. http://localhost/owncloud/index.php/settings/apps?installed), select <code>JavaScript XMPP Chat</code> and click on <code>enable</code>.
