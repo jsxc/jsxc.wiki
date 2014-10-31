@@ -4,6 +4,7 @@
 ## JSXC
 - [Install](https://github.com/sualko/jsxc/wiki/Install-jsxc)
 - [Events](https://github.com/sualko/jsxc/wiki/events)
+- [Libraries](https://github.com/sualko/jsxc/wiki/Libraries)
 
 ## Owncloud
 - [Install ojsxc (owncloud)](https://github.com/sualko/jsxc/wiki/Install-ojsxc-(owncloud))
