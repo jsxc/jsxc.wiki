@@ -22,6 +22,15 @@ xmpp: {
    onlogin: true
 },
 
+/** default xmpp priorities */
+priority: {
+   online: 0,
+   chat: 0,
+   away: 0,
+   xa: 0,
+   dnd: 0
+},
+
 /** If all 3 properties are set, the login form is used */
 loginForm: {
    /** jquery object from form */
