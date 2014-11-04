@@ -17,7 +17,7 @@ Go to the owncloud admin page:
 
 <dl>
 	<dt>BOSH url</dt>
-	<dd>The url to your bosh server (e.g. <code>/http-bind/</code>). Please beware of the same-origin-policy. If your XMPP server doesn't reside on the same host as your OwnCloud, use the Apache ProxyRequest (preferred method) or modify the CSP by defining 'custom_csp_policy' in OwnCloud's config.php.
+	<dd>The url to your bosh server (e.g. <code>/http-bind/</code>). Please beware of the same-origin-policy. If your XMPP server doesn't reside on the same host as your OwnCloud, use the Apache ProxyRequest (preferred method) or modify the CSP by defining 'custom_csp_policy' in OwnCloud's config.php (BOSH test will fail, see #93).
 	<b>Example:</b>
 <pre><code>/* Custom CSP policy, changing this will overwrite the standard policy */	
 "custom_csp_policy" => "default-src 'self' https://your.xmpp.server.com:PORT; script-src 'self' 'unsafe-eval'; 
