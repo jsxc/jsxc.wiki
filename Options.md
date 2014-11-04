@@ -60,7 +60,7 @@ notification: true,
 /** duration for notification */
 popupDuration: 6000,
 
-/** Path root of JSXC installation */
+/** Absolute path root of JSXC installation */
 root: '',
 
 /** Timeout for restore in ms */
@@ -76,6 +76,9 @@ displayRosterMinimized: function() {
 
 /** Set to true if you want to hide offline buddies. */
 hideOffline: false,
+
+/** Mute notification sound? */
+muteNotification: false,
 
 /**
  * If no avatar is found, this function is called.
@@ -93,6 +96,7 @@ defaultAvatar: function() {
  * @memberOf jsxc.options
  * @param username String username
  * @param password String password
+ * @returns {object literal} at least xmpp.url
  */
 loadSettings: function() {
 
