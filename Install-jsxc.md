@@ -9,16 +9,23 @@ Obviously you need a running [web server](http://www.webdevelopersnotes.com/host
 4. Create a file in each folder: <code>jsxc.example.css</code> in <code>css</code>, <code>jsxc.example.js</code> in <code>js</code> and <code>getturncredentials.json</code> in <code>ajax</code>
 5. Adjust permissions
 
+Your folder structure should now look like:
+
+jsxc.example/
+- jsxc/
+- css/
+ - jsxc.example.css
+- ajax/
+ - getturncredentials.json
+- js/
+ - jsxc.example.js
+
 ## 1 Include
-Now include all these files in your template (in version 1.0 these files will be concatenated) 
+Now include all these files in your template:
 
 ```
 <!-- Javascript -->
-<script src="jsxc.example/jsxc/lib/jquery.min.js"></script>
-<script src="jsxc.example/jsxc/lib/jquery.ui.min.js"></script>
-<script src="jsxc.example/jsxc/lib/jquery.colorbox-min.js"></script>
-<script src="jsxc.example/jsxc/lib/jquery.slimscroll.js"></script>
-<script src="jsxc.example/jsxc/lib/jquery.fullscreen.js"></script>
+<!-- Nightly/development files:  
 <script src="jsxc.example/jsxc/lib/strophe.js"></script>
 <script src="jsxc.example/jsxc/lib/strophe.muc.js"></script>
 <script src="jsxc.example/jsxc/lib/strophe.disco.js"></script>
@@ -34,7 +41,12 @@ Now include all these files in your template (in version 1.0 these files will be
 <script src="jsxc.example/jsxc/lib/otr/build/dep/eventemitter.js"></script>
 <script src="jsxc.example/jsxc/lib/otr/build/otr.js"></script>
 <script src="jsxc.example/jsxc/jsxc.lib.js"></script>
-<script src="jsxc.example/jsxc/jsxc.lib.webrtc.js"></script>
+<script src="jsxc.example/jsxc/jsxc.lib.webrtc.js"></script> 
+-->
+	  
+<!-- Build files: -->
+<script src="jsxc.example/jsxc/jsxc.dep.js"></script>
+<script src="jsxc.example/jsxc/jsxc.js"></script>
 
 <script src="jsxc.example/js/jsxc.example.js"></script>
 
