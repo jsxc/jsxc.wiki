@@ -28,6 +28,26 @@ __a) Packed version:__
         "sjsxc/js/jsxc/lib/jquery.colorbox-min.js",
         "sjsxc/js/jsxc/lib/jquery.slimscroll.js",
         "sjsxc/js/jsxc/lib/jquery.fullscreen.js",
+        "sjsxc/js/jsxc/lib/jsxc.dep.min.js",
+        "sjsxc/js/jsxc/jsxc.min.js",
+        "sjsxc/js/sjsxc.config.js",
+        "sjsxc/js/sjsxc.js"
+    );
+    
+    [...]
+}
+```
+
+__b) Nightly version:__
+```
+{
+    [...]
+
+    SOGoUIAdditionalJSFiles = (
+        "sjsxc/js/lib/jquery.ui.min.js",
+        "sjsxc/js/jsxc/lib/jquery.colorbox-min.js",
+        "sjsxc/js/jsxc/lib/jquery.slimscroll.js",
+        "sjsxc/js/jsxc/lib/jquery.fullscreen.js",
         "sjsxc/js/jsxc/lib/strophe.js",
         "sjsxc/js/jsxc/lib/strophe.muc.js",
         "sjsxc/js/jsxc/lib/strophe.disco.js",
@@ -44,26 +64,6 @@ __a) Packed version:__
         "sjsxc/js/jsxc/lib/otr/build/otr.js",
         "sjsxc/js/jsxc/jsxc.lib.js",
         "sjsxc/js/jsxc/jsxc.lib.webrtc.js",
-        "sjsxc/js/sjsxc.config.js",
-        "sjsxc/js/sjsxc.js"
-    );
-    
-    [...]
-}
-```
-
-__b) Nightly version__
-```
-{
-    [...]
-
-    SOGoUIAdditionalJSFiles = (
-        "sjsxc/js/lib/jquery.ui.min.js",
-        "sjsxc/js/jsxc/lib/jquery.colorbox-min.js",
-        "sjsxc/js/jsxc/lib/jquery.slimscroll.js",
-        "sjsxc/js/jsxc/lib/jquery.fullscreen.js",
-        "sjsxc/js/jsxc/lib/jsxc.dep.min.js",
-        "sjsxc/js/jsxc/jsxc.min.js",
         "sjsxc/js/sjsxc.config.js",
         "sjsxc/js/sjsxc.js"
     );
