@@ -4,7 +4,7 @@ You find a working example at [jsxc/example/](https://github.com/sualko/jsxc/blo
 Obviously you need a running [web server](http://www.webdevelopersnotes.com/hosting/list_of_web_servers.php3) (e.g. Apache) and a [XMPP server](http://xmpp.org/xmpp-software/servers/) with BOSH support (e.g. ejabberd). Next you have to configure your XMPP server, maybe activate your BOSH module and to make sure, that your BOSH Server is reachable by your website. If your XMPP server supports [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS) everything should be fine, otherwise you have to create a proxy (see [prepare apache](https://github.com/sualko/jsxc/wiki/Prepare-apache)).
 
 1. Install web server, xmpp server, (bosh server)
-2. Download and extract jsxc ([stable](https://github.com/sualko/jsxc/releases) / [development](https://github.com/sualko/jsxc/)) to a folder of your choice (e.g. jsxc.example)
+2. Download and extract jsxc ([a) stable](https://github.com/sualko/jsxc/releases) / [b) development](https://github.com/sualko/jsxc/)) to a folder of your choice (e.g. jsxc.example)
 3. Create three folders in your directory <code>css</code>, <code>ajax</code> and <code>js</code>
 4. Create a file in each folder: <code>jsxc.example.css</code> in <code>css</code>, <code>jsxc.example.js</code> in <code>js</code> and <code>getturncredentials.json</code> in <code>ajax</code>
 5. Adjust permissions
@@ -25,7 +25,14 @@ Now include all these files in your template:
 
 ```
 <!-- Javascript -->
-<!-- Nightly/development files:  
+
+<script src="jsxc.example/jsxc/lib/jquery.min.js"></script>
+<script src="jsxc.example/jsxc/lib/jquery.ui.min.js"></script>
+<script src="jsxc.example/jsxc/lib/jquery.colorbox-min.js"></script>
+<script src="jsxc.example/jsxc/lib/jquery.slimscroll.js"></script>
+<script src="jsxc.example/jsxc/lib/jquery.fullscreen.js"></script>
+
+<!-- b) Nightly/development files:  
 <script src="jsxc.example/jsxc/lib/strophe.js"></script>
 <script src="jsxc.example/jsxc/lib/strophe.muc.js"></script>
 <script src="jsxc.example/jsxc/lib/strophe.disco.js"></script>
@@ -44,8 +51,8 @@ Now include all these files in your template:
 <script src="jsxc.example/jsxc/jsxc.lib.webrtc.js"></script> 
 -->
 	  
-<!-- Build files: -->
-<script src="jsxc.example/jsxc/jsxc.dep.js"></script>
+<!-- a) Build files: -->
+<script src="jsxc.example/jsxc/lib/jsxc.dep.js"></script>
 <script src="jsxc.example/jsxc/jsxc.js"></script>
 
 <script src="jsxc.example/js/jsxc.example.js"></script>
