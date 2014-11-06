@@ -12,4 +12,4 @@ git submodule update --init --recursive
 ```
 
 ### Configuration
-Rename <code>ijsxc/js/ijsxc.config.sample.js</code> to <code>ijsxc/js/ijsxc.config.js</code> and adjust the values for xmpp server, bosh url and xmpp domain and the values for webrtc in <code>ijsxc/ajax/getturncredentials.php</code>.
+Rename <code>config.inc.php.sample</code> to <code>config.inc.php</code> and adjust the values for xmpp server, bosh url and xmpp domain and the values for webrtc.
