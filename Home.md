@@ -9,3 +9,6 @@
 ## Owncloud
 - [Install ojsxc (owncloud)](https://github.com/sualko/jsxc/wiki/Install-ojsxc-(owncloud))
 - [Install ejabberd (owncloud)](https://github.com/sualko/jsxc/wiki/Install-ejabberd-(owncloud))
+
+## SOGo
+- [Install sjsxc (SOGo)](https://github.com/sualko/jsxc/wiki/Install-sjsxc-(SOGo))
