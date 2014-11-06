@@ -12,3 +12,6 @@
 
 ## SOGo
 - [Install sjsxc (SOGo)](https://github.com/sualko/jsxc/wiki/Install-sjsxc-(SOGo))
+
+## Ilias
+- [Install ijsxc (Ilias)](https://github.com/sualko/jsxc/wiki/Install-ijsxc-(Ilias))
