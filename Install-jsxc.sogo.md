@@ -6,7 +6,7 @@ Download the latest version from [releases](https://github.com/sualko/sjsxc/rele
 __b) Nightly version__
 ```
 cd /opt
-git clone https://github.com/sualko/sjsxc
+git clone https://github.com/sualko/jsxc.sogo
 cd sjsxc
 git submodule update --init --recursive
 ln -s /opt/sjsxc /usr/lib/GNUstep/SOGo/WebServerResources/
