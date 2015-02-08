@@ -3,6 +3,7 @@
 
 ## JSXC
 - [Install](https://github.com/sualko/jsxc/wiki/Install-jsxc)
+- [Developer notes](https://github.com/sualko/jsxc/wiki/Developer-notes)
 - [Events](https://github.com/sualko/jsxc/wiki/events)
 - [Libraries](https://github.com/sualko/jsxc/wiki/Libraries)
 
