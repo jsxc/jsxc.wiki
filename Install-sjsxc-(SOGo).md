@@ -1,7 +1,7 @@
 ### Get the code
 __a) Packed version__
 
-Download the latest version from [releases](https://github.com/sualko/sjsxc/releases) and extract it to <code>/usr/lib/GNUstep/SOGo/WebServerResources/</code>.
+Download the latest version from [releases](https://github.com/jsxc/sjsxc/releases) and extract it to <code>/usr/lib/GNUstep/SOGo/WebServerResources/</code>.
 
 __b) Nightly version__
 ```
