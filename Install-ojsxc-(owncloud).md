@@ -1,12 +1,12 @@
 ### 1) Prepare system
-* [Apache](https://github.com/sualko/jsxc/wiki/Prepare-apache)
-* [Install ejabberd](https://github.com/sualko/jsxc/wiki/Install-ejabberd-(owncloud))
+* [Apache](https://github.com/jsxc/jsxc/wiki/Prepare-apache)
+* [Install ejabberd](https://github.com/jsxc/jsxc/wiki/Install-ejabberd-(owncloud))
 
 ### 2) Get it
 **Stable:** [http://apps.owncloud.com/](http://apps.owncloud.com/content/show.php/JavaScript+XMPP+Chat?content=162257)<br />
 Download and extract <code>ojsxc/</code> to your apps directory (e.g. /var/www/owncloud/apps/).
 
-**Nightly:** [https://github.com/sualko/ojsxc/](https://github.com/sualko/ojsxc/archive/master.zip)<br />
+**Nightly:** [https://github.com/jsxc/ojsxc/](https://github.com/sualko/ojsxc/archive/master.zip)<br />
 Download and extract to <code>ojsxc/</code> and move it to your apps directory (e.g. /var/www/owncloud/apps/). **You have to enable owncloud debugging!**
 
 ### 3) Enable it
