@@ -1,7 +1,7 @@
 ### Get the code
 __a) Packed versions__
 
-Download the latest version from [releases](https://github.com/sualko/jsxc.ilias/releases) and extract it to <code>ILIAS_DIR/Customizing/global/plugins/Services/UIComponent/UserInterfaceHook/</code>.
+Download the latest version from [releases](https://github.com/jsxc/jsxc.ilias/releases) and extract it to <code>ILIAS_DIR/Customizing/global/plugins/Services/UIComponent/UserInterfaceHook/</code>.
 
 __b) Nightly version__
 ```
