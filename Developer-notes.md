@@ -17,8 +17,10 @@ git submodule update --init --recursive
 ```
 
 ### Libaries
-- jQuery (http://jquery.com/)
-- Strophe.js (http://strophe.im/strophejs/)
-- Strophe.js Plugins (https://github.com/strophe/strophejs-plugins)
-- OTR (https://github.com/arlolra/otr)
-- strophe.jingle (https://github.com/ESTOS/strophe.jingle)
+[Libaries](https://github.com/jsxc/jsxc/wiki/Libraries)
+
+### Events
+[Events](https://github.com/jsxc/jsxc/wiki/events)
+
+### Locales
+We use [webtranslateit.com](https://webtranslateit.com/en/projects/10365-JSXC) to organize our translations and [wti](https://webtranslateit.com/en/docs/web_translate_it_client/) to synchronise those.
