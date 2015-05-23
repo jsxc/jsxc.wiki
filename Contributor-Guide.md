@@ -1,0 +1,18 @@
+There are plenty of ways to give something back to the open source community. Following you find a couple of them for JSXC and no matter which you choose, we appreciate every help.
+
+## Report a bug
+You found a bug in a stable release of JSXC? Please open a new issue for it on our [issue tracker](https://github.com/jsxc/jsxc/issues). You want to minimize the number of bugs in stable releases?  Just subscribe to our [mailing list](https://mailman.uni-konstanz.de/mailman/listinfo/jsxc) to receive notifications about new beta versions.
+
+## Contribute code
+You find detailed information in our [developer notes](https://github.com/jsxc/jsxc/wiki/Developer-notes), but the following steps describes the general process.
+
+1. Fork the corresponding repository
+2. Create a local branch for your fix
+3. Commit your changes and push your created branch to your fork
+4. Open a new pull request into our develop branch
+
+## Translate JSXC into your language
+JSXC is currently translated into [7 languages](https://webtranslateit.com/en/projects/10365-JSXC/project_locales) and we are always looking for new translators, which add new or complete existing languages. Interested? [Request an invitation](https://webtranslateit.com/en/projects/10365-JSXC/invitation_request).
+
+## Announce
+You like JSXC and you have a blog? It would be great if you could write a small post about JSXC.
