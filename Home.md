@@ -6,6 +6,7 @@
 - [Developer notes](https://github.com/sualko/jsxc/wiki/Developer-notes)
 - [Events](https://github.com/sualko/jsxc/wiki/events)
 - [Libraries](https://github.com/sualko/jsxc/wiki/Libraries)
+- [Contributor Guide](https://github.com/jsxc/jsxc/wiki/Contributor-Guide)
 
 ## Owncloud
 - [Install ojsxc (owncloud)](https://github.com/sualko/jsxc/wiki/Install-ojsxc-(owncloud))
