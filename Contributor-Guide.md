@@ -3,6 +3,14 @@ There are plenty of ways to give something back to the open source community. Fo
 ## Report a bug
 You found a bug in a stable release of JSXC? Please open a new issue for it on our [issue tracker](https://github.com/jsxc/jsxc/issues). You want to minimize the number of bugs in stable releases?  Just subscribe to our [mailing list](https://mailman.uni-konstanz.de/mailman/listinfo/jsxc) to receive notifications about new beta versions.
 
+Please provide the following points in your issue:
+- Which jsxc version number do you use?
+- In which system do you use jsxc? (e.g. owncloud, sogo, ...)
+- Can you reproduce your issue? If yes, how?
+- Which browser and browser version do you use?
+- Do you have any browser plugins enabled?
+- Do you see any errors in your javascript console?
+
 ## Contribute code
 You find detailed information in our [developer notes](https://github.com/jsxc/jsxc/wiki/Developer-notes), but the following steps describes the general process.
 
