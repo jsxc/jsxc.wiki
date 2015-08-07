@@ -1,0 +1,1 @@
+Enable [jsxc](https://github.com/jsxc/jsxc/wiki/Debugging) and [owncloud](https://doc.owncloud.org/server/7.0/developer_manual/general/debugging.html#debug-mode) debug mode to receive debug messages in your javascript console.
