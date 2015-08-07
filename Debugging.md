@@ -1,0 +1,1 @@
+Open your javascript console, enter <code>jsxc.storage.setItem("debug", true);</code> and reload your page to receive debug messages in your console.
