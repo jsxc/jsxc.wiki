@@ -7,10 +7,12 @@
 - [Events](https://github.com/sualko/jsxc/wiki/events)
 - [Libraries](https://github.com/sualko/jsxc/wiki/Libraries)
 - [Contributor Guide](https://github.com/jsxc/jsxc/wiki/Contributor-Guide)
+- [Debugging](https://github.com/jsxc/jsxc/wiki/Debugging)
 
 ## Owncloud
 - [Install ojsxc (owncloud)](https://github.com/sualko/jsxc/wiki/Install-ojsxc-(owncloud))
 - [Install ejabberd (owncloud)](https://github.com/sualko/jsxc/wiki/Install-ejabberd-(owncloud))
+- [Debugging with Owncloud](https://github.com/jsxc/jsxc/wiki/Owncloud-Debugging)
 
 ## SOGo
 - [Install sjsxc (SOGo)](https://github.com/sualko/jsxc/wiki/Install-sjsxc-(SOGo))
