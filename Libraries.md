@@ -11,12 +11,15 @@ Name | License |
 [strophejs.disco](https://github.com/strophe/strophejs-plugins) *|MIT|
 [strophejs.caps](https://github.com/strophe/strophejs-plugins) *|MIT|
 [strophejs.vcard](https://github.com/strophe/strophejs-plugins) *|MIT|
-[strophe.jingle](https://github.com/strophe/strophejs-plugins) *|MIT|
+[strophe.jinglejs](https://github.com/sualko/strophe.jinglejs) *|MIT|
 [otr](https://arlolra.github.io/otr/) *|MPL 2.0|
 &nbsp; [salsa20](https://github.com/cryptocat/cryptocat) *|(AGPL3)|
 &nbsp; [cryptoJS](http://code.google.com/p/crypto-js) *|http://code.google.com/p/crypto-js/wiki/License|
 &nbsp; [bigInt](http://www.leemon.com/crypto/BigInt.html) *|public domain|
 &nbsp; [eventemitter](http://git.io/ee) *|MIT|
+&nbsp; [i18next](http://i18next.com/) *|MIT|
+&nbsp; [Magnific Popup](http://dimsemenov.com/plugins/magnific-popup/) *|MIT|
+&nbsp; [favico.js](https://github.com/ejci/favico.js) *|MIT|
 
 \* Concatenated in jsxc.dep
 
