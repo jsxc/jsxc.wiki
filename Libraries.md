@@ -17,9 +17,9 @@ Name | License |
 &nbsp; [cryptoJS](http://code.google.com/p/crypto-js) *|http://code.google.com/p/crypto-js/wiki/License|
 &nbsp; [bigInt](http://www.leemon.com/crypto/BigInt.html) *|public domain|
 &nbsp; [eventemitter](http://git.io/ee) *|MIT|
-&nbsp; [i18next](http://i18next.com/) *|MIT|
-&nbsp; [Magnific Popup](http://dimsemenov.com/plugins/magnific-popup/) *|MIT|
-&nbsp; [favico.js](https://github.com/ejci/favico.js) *|MIT|
+[i18next](http://i18next.com/) *|MIT|
+[Magnific Popup](http://dimsemenov.com/plugins/magnific-popup/) *|MIT|
+[favico.js](https://github.com/ejci/favico.js) *|MIT|
 
 \* Concatenated in jsxc.dep
 
