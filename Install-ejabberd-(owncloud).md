@@ -25,6 +25,9 @@ sudo chown ejabberd:ejabberd auth_oc_user.php
 sudo chmod u+x auth_ejabberd_oc.php
 sudo chmod u+x auth_oc_user.php
 ```
+
+If your Owncloud root is different to <code>/var/www/owncloud/</code> you have to adjust <code>$oc_root</code> in <code>auth_ejabberd_oc.php</code>.
+
 You can check the above with the following:
 ```
 su ejabberd -c /etc/ejabberd/auth_ejabberd_oc.php
@@ -65,6 +68,10 @@ Add <code>mod_http_bind</code> to the modules section:
 {modules,
  [
   {mod_http_bind, []},
+```
+Make sure you added your domain to the hosts section (some users reported that they needed to add localhost ip to there config to get bosh working):
+```
+{hosts, ["localhost", "127.0.0.1", "YOUR_DOMAIN"]}.
 ```
 Restart ejabberd:
 ```
