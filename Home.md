@@ -1,5 +1,6 @@
 ## General
 - [Prepare apache](https://github.com/sualko/jsxc/wiki/Prepare-apache)
+- [Prepare lighttpd](https://github.com/jsxc/jsxc/wiki/Prepare-lighttpd)
 
 ## JSXC
 - [Install](https://github.com/sualko/jsxc/wiki/Install-jsxc)
