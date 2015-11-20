@@ -13,7 +13,8 @@
 
 ## Owncloud
 - [Install ojsxc (owncloud)](https://github.com/sualko/jsxc/wiki/Install-ojsxc-(owncloud))
-- [Install ejabberd (owncloud)](https://github.com/sualko/jsxc/wiki/Install-ejabberd-(owncloud))
+- [Install ejabberd (owncloud) | Ubuntu 12.04](https://github.com/jsxc/jsxc/wiki/Install-ejabberd-(owncloud)-%7C-Ubuntu-12.04)
+- [Install ejabberd (owncloud) | ArchLinux](https://github.com/jsxc/jsxc/wiki/Install-ejabberd-(owncloud)-%7C-ArchLinux)
 - [Debugging with Owncloud](https://github.com/jsxc/jsxc/wiki/Owncloud-Debugging)
 
 ## SOGo
