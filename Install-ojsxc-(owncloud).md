@@ -1,6 +1,7 @@
 ### 1) Prepare system
 * [Apache](https://github.com/jsxc/jsxc/wiki/Prepare-apache)
-* [Install ejabberd](https://github.com/jsxc/jsxc/wiki/Install-ejabberd-(owncloud))
+* [Install ejabberd on Ubuntu 12.04](https://github.com/jsxc/jsxc/wiki/Install-ejabberd-(owncloud)-%7C-Ubuntu-12.04)
+* [Install ejabberd on ArchLinux](https://github.com/jsxc/jsxc/wiki/Install-ejabberd-(owncloud)-%7C-ArchLinux)
 
 ### 2) Get it
 [http://apps.owncloud.com/](http://apps.owncloud.com/content/show.php/JavaScript+XMPP+Chat?content=162257)<br />
