@@ -98,7 +98,7 @@ hosts:
   - "example.com"
 
 ```
-Restart ejabberd:
+Start ejabberd:
 ```
 systemctl enable ejabberd
 systemctl start ejabberd
