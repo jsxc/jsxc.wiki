@@ -106,4 +106,4 @@ systemctl start ejabberd
 Finished!
 
 __Note:__
-- php errors and authentication failures will be logged to <code>/var/log/ejabberd/</code>
+- php errors and authentication failures will be logged to <code>/var/log/ejabberd/oc.log</code>
