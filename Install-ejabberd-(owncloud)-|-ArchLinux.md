@@ -8,7 +8,7 @@ sudo -i
 pacman -Syu
 pacman -S ejabberd wget
 ```
-We need access to the apache document root:
+We need access to the nginx document root:
 ```
 sudo usermod -a -G http ejabberd
 sudo chmod -R g+w /usr/share/webapps/owncloud
