@@ -12,6 +12,8 @@ We need access to the apache document root:
 sudo adduser ejabberd www-data
 sudo chmod -R g+w /var/www/OWNCLOUD_DIR
 ```
+**Attention!** Owncloud resets permission of <code>OWNCLOUD_DIR/config/config.php</code> back to <code>640</code> after every update.
+
 Now copy the <code>auth_ejabberd_oc.php</code> and <code>auth_oc_user.php</code> from [ojsxc](https://github.com/sualko/ojsxc) to <code>/etc/ejabberd/</code> and adjust owner and permission.
 ```
 sudo mv auth_ejabberd_oc.php /etc/ejabberd/
