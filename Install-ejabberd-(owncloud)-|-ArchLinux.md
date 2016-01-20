@@ -13,6 +13,8 @@ We need access to the nginx document root:
 sudo usermod -a -G http ejabberd
 sudo chmod -R g+w /usr/share/webapps/owncloud
 ```
+**Attention!** Owncloud resets permission of OWNCLOUD_DIR/config/config.php back to 640 after every update.
+
 Now copy the <code>auth_ejabberd_oc.php</code> and <code>auth_oc_user.php</code> from [ojsxc](https://github.com/owncloud/jsxc.chat) to <code>/etc/ejabberd/</code> and adjust owner and permission.
 ```
 cd /etc/ejabberd/
