@@ -20,7 +20,7 @@ In addition to the WordpRess installation you need a running XMPP server with BO
           },
           xmpp: {
              url: 'http://my_xmpp_server.com:7070/http-bind/',		   
-             resource: 'push'
+             resource: 'jsxc'
           }
        });
     });
