@@ -1,4 +1,4 @@
-In addition to the WordpRess installation you need a running XMPP server with BOSH support. Next you have to configure your XMPP server, maybe activate your BOSH module and to make sure, that your BOSH Server is reachable by your website. If your XMPP server supports [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS) everything should be fine, otherwise you have to create a proxy (see [prepare apache](https://github.com/jsxc/jsxc/wiki/Prepare-apache)).
+In addition to the WordpRess installation you need a running XMPP server with BOSH support. Next you have to configure your XMPP server, maybe activate your BOSH module and to make sure, that your BOSH Server is reachable by your website. If your XMPP server supports [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS) everything should be fine.
 
 1. Install web server, xmpp server, (bosh server)
 2. Download and extract [jsxc](https://github.com/jsxc/jsxc/releases) to a folder of your choice inside of your the folder of your WordPress theme (e.g. /data/mydomain.com/webroot/wp-content/themes/mytheme/jsxc).
