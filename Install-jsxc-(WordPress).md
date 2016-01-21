@@ -27,7 +27,7 @@ In addition to the WordpRess installation you need a running XMPP server with BO
 ```
 Replace `my_xmpp_server.com` with the domain of you XMPP server and `http://my_xmpp_server.com:7070/http-bind/` with a correct URL of your XMPP server's client connections.
 Also replace `#page-login-form`, `#page-user-login`, `#page-user-pass` and `#logout-element` with correct id's of your site (more info you can find in [options description] (https://github.com/jsxc/jsxc/blob/master/src/jsxc.lib.options.js)).  
-4. Create a **jsxc-custom.css** file inside of the styles directory of your site (e.g. /data/mydomain.com/webroot/wp-content/themes/mytheme/css/).
+4. Create a **jsxc-custom.css** file inside of the styles directory of your site (e.g. /data/mydomain.com/webroot/wp-content/themes/mytheme/css/).   
 5. Insert the following lines of code into some shared page (e.g. header.php):
 ```html
     <link href="<?php echo get_template_directory_uri(); ?>/jsxc/css/jquery-ui.min.css" media="all" rel="stylesheet" type="text/css" />
