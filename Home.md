@@ -22,3 +22,6 @@
 
 ## Ilias
 - [Install ijsxc (Ilias)](https://github.com/sualko/jsxc/wiki/Install-ijsxc-(Ilias))
+
+## WordPress
+- [Install ijsxc (WordPress)](https://github.com/jsxc/jsxc/wiki/Install-jsxc-(WordPress))
