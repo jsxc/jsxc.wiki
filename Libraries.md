@@ -20,6 +20,7 @@ Name | License |
 [i18next](http://i18next.com/) *|MIT|
 [Magnific Popup](http://dimsemenov.com/plugins/magnific-popup/) *|MIT|
 [favico.js](https://github.com/ejci/favico.js) *|MIT|
+[emoji one](http://emojione.com) *|CC-BY 4.0|
 
 \* Concatenated in jsxc.dep
 
