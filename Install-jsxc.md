@@ -38,7 +38,6 @@ Now include all these files in your template:
 
 <!-- Stylesheets -->
 <link href="jsxc.example/jsxc/lib/jquery-ui.min.css" media="all" rel="stylesheet" type="text/css" />
-<link href="jsxc.example/jsxc/lib/jquery.mCustomScrollbar.css" media="all" rel="stylesheet" type="text/css" />
 <link href="jsxc.example/jsxc/jsxc.css" media="all" rel="stylesheet" type="text/css" />
 <link href="jsxc.example/jsxc/jsxc.webrtc.css" media="all" rel="stylesheet" type="text/css" />
 
@@ -57,7 +56,7 @@ $(function() {
          pass: '#password'
       },
       logoutElement: $('#logout'),
-      root: '/jsxc.example/',
+      root: '/jsxc.example/jsxc',
       xmpp: {
          url: 'http://localhost:5280/http-bind/',
          domain: 'localhost',
