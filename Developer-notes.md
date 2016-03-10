@@ -55,7 +55,7 @@ Now you are ready for development.
 
 
 ## Proceeding
-- call <code>grunt</code>
+- call <code>grunt</code> in <code>jsxc/</code> (and <code>jsxc.APPNAME/</code>)
 - make your modifications in <code>src/</code> and <code>scss/</code>
 - check your results on <code>example/dev.html</code> (maybe you want to enable [debugging](#debugging))
 - <code>git add ...</code>
