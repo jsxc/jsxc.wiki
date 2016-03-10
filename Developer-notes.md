@@ -41,8 +41,7 @@ npm install
 In <code>jsxc/</code> you have also to run:
 ```
 bower install
-`
-``
+```
 
 <a name="pre-commit"></a>
 To prevent syntax errors and bad code style, install our git pre-commit hook:
