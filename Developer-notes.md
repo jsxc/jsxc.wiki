@@ -38,7 +38,7 @@ To install all dependencies you have to go to <code>jsxc/</code> or <code>jsxc.A
 npm install
 ```
 
-In <code>jsxc/</code> you have also to run:
+In <code>jsxc/</code> resp. <code>jsxc.APPNAME/js/jsxc/</code> you have also to run:
 ```
 bower install
 ```
