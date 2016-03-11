@@ -30,7 +30,7 @@ apt-get install nodejs
 
 Now install grunt:
 ```
-npm install -g grunt-cli
+npm install -g grunt-cli bower
 ```
 
 To install all dependencies you have to go to <code>jsxc/</code> or <code>jsxc.APPNAME/</code> and <code>jsxc.APPNAME/js/jsxc/</code> and run:
