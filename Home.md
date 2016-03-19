@@ -8,6 +8,7 @@
 - [Developer notes](https://github.com/sualko/jsxc/wiki/Developer-notes)
 - [Events](https://github.com/sualko/jsxc/wiki/events)
 - [Libraries](https://github.com/sualko/jsxc/wiki/Libraries)
+- [Variables](https://github.com/jsxc/jsxc/wiki/Variables)
 - [Contributor Guide](https://github.com/jsxc/jsxc/wiki/Contributor-Guide)
 - [Debugging](https://github.com/jsxc/jsxc/wiki/Debugging)
 
