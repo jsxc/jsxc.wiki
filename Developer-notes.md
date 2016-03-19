@@ -99,5 +99,9 @@ Open your javascript console (e.g. ctrl+shift+I) and enter <code>jsxc.storage.se
 ### Events
 [Events](https://github.com/jsxc/jsxc/wiki/events)
 
+### Variables
+[Variables](https://github.com/jsxc/jsxc/wiki/Variables)
+
+
 ### Locales
 We use [webtranslateit.com](https://webtranslateit.com/en/projects/10365-JSXC) to organize our translations and [wti](https://webtranslateit.com/en/docs/web_translate_it_client/) to synchronise those.
