@@ -5,6 +5,9 @@ server {
         ...
         location /http-bind {
                 proxy_pass http://127.0.0.1:5280;
+                proxy_set_header Host $host;
+                tcp_nodelay on;
+
         }
 }
 ```
