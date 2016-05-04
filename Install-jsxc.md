@@ -5,8 +5,8 @@ Obviously you need a running [web server](http://www.webdevelopersnotes.com/host
 
 1. Install web server, xmpp server, (bosh server)
 2. Download and extract [jsxc](https://github.com/jsxc/jsxc/releases) to a folder of your choice (e.g. jsxc.example)
-3. Create three folders in your directory <code>css</code>, <code>ajax</code> and <code>js</code>
-4. Create a file in each folder: <code>jsxc.example.css</code> in <code>css</code>, <code>jsxc.example.js</code> in <code>js</code> and <code>getturncredentials.json</code> in <code>ajax</code>
+3. Create two folders in your directory <code>css</code> and <code>js</code>
+4. Create a file in each folder: <code>jsxc.example.css</code> in <code>css</code> and <code>jsxc.example.js</code> in <code>js</code>
 5. Adjust permissions
 
 Your folder structure should now look like:
@@ -15,8 +15,6 @@ jsxc.example/
 - jsxc/
 - css/
  - jsxc.example.css
-- ajax/
- - getturncredentials.json
 - js/
  - jsxc.example.js
 
@@ -39,7 +37,6 @@ Now include all these files in your template:
 <!-- Stylesheets -->
 <link href="jsxc.example/jsxc/lib/jquery-ui.min.css" media="all" rel="stylesheet" type="text/css" />
 <link href="jsxc.example/jsxc/jsxc.css" media="all" rel="stylesheet" type="text/css" />
-<link href="jsxc.example/jsxc/jsxc.webrtc.css" media="all" rel="stylesheet" type="text/css" />
 
 <link href="jsxc.example/css/jsxc.example.css" media="all" rel="stylesheet" type="text/css" />
 ```
