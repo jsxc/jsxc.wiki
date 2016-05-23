@@ -39,3 +39,7 @@ Go to the owncloud admin page:
 	<dt>TURN ttl</dt>
 	<dd>Lifetime of credentials.</dd>
 </dl>
+
+#### Internal JSXC XMPP server
+
+OJSXC implements a minimal XMPP server, just enough such that JSXC works. It is meant as a starting point, as long as you only run JSXC on ownCloud. As soon as you require more features (external clients, server-to-server communications, …) you should install a full-fledged XMPP server (they are pretty easy to install).
