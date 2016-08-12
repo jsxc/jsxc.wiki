@@ -63,7 +63,7 @@ $(function() {
 });
 ```
 
-Adjust the values according to your application. For example, if your login form has no id, but his container does, set <code>loginForm.form</code> to <code>#container > form</code>. Check out our [options](https://github.com/jsxc/jsxc/wiki/Options) for more cool stuff.
+Adjust the values according to your application. For example, if your login form has no id, but its container does, set <code>loginForm.form</code> to <code>#container > form</code>. Check out our [options](https://github.com/jsxc/jsxc/wiki/Options) for more cool stuff.
 
 ## 3 Attach handler
 
