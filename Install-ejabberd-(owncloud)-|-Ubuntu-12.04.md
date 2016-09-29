@@ -38,7 +38,7 @@ If you see no errors, everything works fine. Abort with Ctrl+C.
 
 Now change the authentication method from internal to our external script and activate bosh:
 ```
-vim /etc/ejabberd/ejabberd.cfg
+vim /etc/ejabberd/ejabberd.cfg OR vim /etc/ejabberd/ejabberd.yml (Ubuntu 16.04)
 ```
 ```
 %%%   ==============
