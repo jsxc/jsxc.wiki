@@ -22,5 +22,7 @@ You find detailed information in our [developer notes](https://github.com/jsxc/j
 ## Translate JSXC into your language
 JSXC is currently translated into [7 languages](https://webtranslateit.com/en/projects/10365-JSXC/project_locales) and we are always looking for new translators, which add new or complete existing languages. Interested? [Request an invitation](https://webtranslateit.com/en/projects/10365-JSXC/invitation_request).
 
+![Translation Statistic](https://webtranslateit.com/api/projects/Ezawdy9FtjrE-oX4MmKOEQ/charts.png)
+
 ## Announce
 You like JSXC and you have a blog? It would be great if you could write a small post about JSXC.
