@@ -25,7 +25,6 @@ __a) Packed version:__
 
     SOGoUIAdditionalJSFiles = (
         "sjsxc/js/lib/jquery.ui.min.js",
-        "sjsxc/js/jsxc/lib/jquery.colorbox-min.js",
         "sjsxc/js/jsxc/lib/jquery.slimscroll.js",
         "sjsxc/js/jsxc/lib/jquery.fullscreen.js",
         "sjsxc/js/jsxc/lib/jsxc.dep.min.js",
@@ -45,7 +44,6 @@ __b) Nightly version:__
 
     SOGoUIAdditionalJSFiles = (
         "sjsxc/js/lib/jquery.ui.min.js",
-        "sjsxc/js/jsxc/dev/lib/jquery.colorbox-min.js",
         "sjsxc/js/jsxc/dev/lib/jquery.slimscroll.js",
         "sjsxc/js/jsxc/dev/lib/jquery.fullscreen.js",
         "sjsxc/js/jsxc/dev/lib/jsxc.dep.js",
