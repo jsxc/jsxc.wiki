@@ -122,12 +122,12 @@ Content of the file _testBosh.txt_ :
     xmpp:version='1.0'
     xmlns='http://jabber.org/protocol/httpbind' xmlns:xmpp='urn:xmpp:xbosh'/>
 ```
-Put the file on from the server where SOGo is installed and run:
+Save the file locally on your computer and run:
 ```
-curl -k -X POST -d@testBosh.txt  https://xmpp.example.com:7443/http-bind/
+curl -X POST -d@testBosh.txt  https://xmpp.example.com:7443/http-bind/
 <body xmlns="http://jabber.org/protocol/httpbind" xmlns:stream="http://etherx.jabber.org/streams" from="example.com" authid="55j3i8xlx2" sid="55j3i8xlx2" secure="true" requests="2" inactivity="30" polling="5" wait="60"><stream:features><mechanisms xmlns="urn:ietf:params:xml:ns:xmpp-sasl"><mechanism>PLAIN</mechanism></mechanisms><bind xmlns="urn:ietf:params:xml:ns:xmpp-bind"/><session xmlns="urn:ietf:params:xml:ns:xmpp-session"><optional/></session></stream:features></body>
 ```
-If you get this kind of output, you are good to go as far as BOSH access to XMPP server is concerned.
+If you get this kind of output, you are good to go as far as BOSH access to XMPP server is concerned, with valid certificate for HTTPS access.
 
 Finally, JSXC core being all about **javascript**, you need to open your browser console (Ctrl-Shift-i on Firefox) and filter all JS information.
 
