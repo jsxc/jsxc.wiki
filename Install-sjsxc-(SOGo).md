@@ -129,7 +129,7 @@ curl -k -X POST -d@testBosh.txt  https://xmpp.example.com:7443/http-bind/
 ```
 If you get this kind of output, you are good to go as far as BOSH access to XMPP server is concerned.
 
-Finally, JSXC being all **javascript**, you need to open your browser console (Ctrl-Shift-i on Firefox) and filter all JS information.
+Finally, JSXC core being all about **javascript**, you need to open your browser console (Ctrl-Shift-i on Firefox) and filter all JS information.
 
 ### Next
 Once JSXC is well anchored in your SOGo interface and you have a fully functionnal OTR-capable integrated chat,
