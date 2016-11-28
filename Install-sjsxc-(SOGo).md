@@ -125,9 +125,12 @@ Content of the file _testBosh.txt_ :
 Save the file locally on your computer and run:
 ```
 curl -X POST -d@testBosh.txt  https://xmpp.example.com:7443/http-bind/
-<body xmlns="http://jabber.org/protocol/httpbind" xmlns:stream="http://etherx.jabber.org/streams" from="example.com" authid="55j3i8xlx2" sid="55j3i8xlx2" secure="true" requests="2" inactivity="30" polling="5" wait="60"><stream:features><mechanisms xmlns="urn:ietf:params:xml:ns:xmpp-sasl"><mechanism>PLAIN</mechanism></mechanisms><bind xmlns="urn:ietf:params:xml:ns:xmpp-bind"/><session xmlns="urn:ietf:params:xml:ns:xmpp-session"><optional/></session></stream:features></body>
 ```
 If you get this kind of output, you are good to go as far as BOSH access to XMPP server is concerned, with valid certificate for HTTPS access.
+```
+<body xmlns="http://jabber.org/protocol/httpbind" xmlns:stream="http://etherx.jabber.org/streams" from="example.com" authid="55j3i8xlx2" sid="55j3i8xlx2" secure="true" requests="2" inactivity="30" polling="5" wait="60"><stream:features><mechanisms xmlns="urn:ietf:params:xml:ns:xmpp-sasl"><mechanism>PLAIN</mechanism></mechanisms><bind xmlns="urn:ietf:params:xml:ns:xmpp-bind"/><session xmlns="urn:ietf:params:xml:ns:xmpp-session"><optional/></session></stream:features></body>
+```
+
 
 Finally, JSXC core being all about **javascript**, you need to open your browser console (Ctrl-Shift-i on Firefox) and filter all JS information.
 
