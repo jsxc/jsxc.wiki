@@ -11,6 +11,7 @@
 - [Variables](https://github.com/jsxc/jsxc/wiki/Variables)
 - [Contributor Guide](https://github.com/jsxc/jsxc/wiki/Contributor-Guide)
 - [Debugging](https://github.com/jsxc/jsxc/wiki/Debugging)
+- [WebRTC](https://github.com/jsxc/jsxc/wiki/WebRTC-how-to)
 
 ## Owncloud
 - [Install ojsxc (owncloud)](https://github.com/sualko/jsxc/wiki/Install-ojsxc-(owncloud))
