@@ -1,5 +1,3 @@
-# WebRTC How To
-
 ## Public STUN/TURN Servers
 
 * **stun.stunprotocol.org** (STUN only) is used by default in JSXC. Is known to be [prone to DDoS attacks](https://groups.google.com/forum/#!topic/stunprotocol/7b7i6jlAVTs).<br>
