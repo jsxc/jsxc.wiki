@@ -1,15 +1,20 @@
 ## Methods
+In general JSXC supports currently data channels (WebRTC) and http upload for file transfer. If http upload is enabled it is the preferred method. If the file is larger as the maximum upload limit, JSXC will fall back to data channels if available.
 
 ### HTTP Upload
+To use http upload your server should support CORS. If it doesn't you have to proxy those request and add the CORS header by yourself as in the example shown.
+
 Ejabberd:
 ```
 @TODO
 ```
 
-Prosody:
+Prosody [mod_http_upload](https://modules.prosody.im/mod_http_upload.html):
 ```
 Component "localhost" "http_upload"
   http_external_url = "https://EXTERNAL_URL/"
+
+http_upload_file_size_limit = 10485760
 ```
 
 Apache:
@@ -45,3 +50,4 @@ Apache:
 ```
 
 ### WebRTC data channel
+See our special [WebRTC page](https://github.com/jsxc/jsxc/wiki/WebRTC-how-to).
