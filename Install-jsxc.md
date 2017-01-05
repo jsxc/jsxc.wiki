@@ -35,8 +35,8 @@ Now include all these files in your template:
 <script src="jsxc.example/js/jsxc.example.js"></script>
 
 <!-- Stylesheets -->
-<link href="jsxc.example/jsxc/lib/jquery-ui.min.css" media="all" rel="stylesheet" type="text/css" />
-<link href="jsxc.example/jsxc/jsxc.css" media="all" rel="stylesheet" type="text/css" />
+<link href="jsxc.example/jsxc/css/jquery-ui.min.css" media="all" rel="stylesheet" type="text/css" />
+<link href="jsxc.example/jsxc/css/jsxc.css" media="all" rel="stylesheet" type="text/css" />
 
 <link href="jsxc.example/css/jsxc.example.css" media="all" rel="stylesheet" type="text/css" />
 ```
