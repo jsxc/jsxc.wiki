@@ -1,6 +1,6 @@
 # Video chat through STUN/TURN server
 
-**This part can be applied to any version of JSXC (Owncloud, SOGo, generic, etc..)
+**This part can be applied to any version of JSXC (Owncloud, SOGo, generic, etc..)**
 
 ## Why STUN/TURN?
 A STUN (Session Traversal Utilities for NAT) server will allow our two end-nodes to know what their public IP is, as we most often sit behind a router in a LAN with private IP addresses. It is only used for that "getting to know each other" phase used to gather all informations about how (if proven possible) establishing our peer-to-peer WebRTC communication.
