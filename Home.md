@@ -22,6 +22,7 @@
 
 ## SOGo
 - [Install sjsxc (SOGo)](https://github.com/sualko/jsxc/wiki/Install-sjsxc-(SOGo))
+- [Video chat for sjsxc via STUN/TURN server](https://github.com/jsxc/jsxc/wiki/Video-chat-through-STUN-TURN-server)
 
 ## Ilias
 - [Install ijsxc (Ilias)](https://github.com/sualko/jsxc/wiki/Install-ijsxc-(Ilias))
