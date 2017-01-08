@@ -64,7 +64,7 @@ _note : from what I gathered, the user password is not used for ephemeral creden
 ## Configure sjsxc for STUN / TURN
 **This part of the wiki is focused on JSXC plugin for SOGo (sjsxc) because default script to generate ephemeral credentials in jsxc is in PHP, which is perfect for Owncloud/ Nextcloud, but not so much for SOGo.**
 
-Please follow [this project](https://gitlab.nomagic.fr/popi/jsxc-rtcpeerconfig) (github mirror [here](https://github.com/popindavibe/jsxc-rtcpeerconfig) ) for a full howto to get **sjsxc** working with **uwsgi** and a python script in order to obtain the proper JSON output for an RTCPeerConfig that can use STUN or authenticate against a TURN's server API to use the relay.
+Please follow [this project](https://gitlab.nomagic.fr/popi/jsxc-rtcpeerconfig) (github mirror [here](https://github.com/popindavibe/jsxc-rtcpeerconfig)) for a full howto to get **sjsxc** working with **uwsgi** and a python script in order to obtain the proper JSON output for an RTCPeerConfig that can use STUN or authenticate against a TURN's server API to use the relay.
 
 
 
