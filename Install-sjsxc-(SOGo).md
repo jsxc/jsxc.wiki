@@ -56,7 +56,7 @@ sjsxc.config = {
     }
 };
 ```
-
+**note : it might be a good idea to use a reverse proxy for reaching the BOSH server (`url` parameter then becoming `https://xmpp.example.com/http-bind/`, otherwise tight-up networks would prevent the user to connect to XMPP's port**.
 
 ### SOGo configuration
 Add <code>SOGoUIAdditionalJSFiles</code> to your sogo config (<code>/etc/sogo/sogo.conf</code>).
