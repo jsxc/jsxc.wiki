@@ -9,6 +9,7 @@ A TURN (Traversal Using Relay NAT) server is a relay server used when peer-to-pe
 
 ## Install and configure coturn
 Below commands are for Debian, adjust to you distribution's package manager. We need openssl version 1.0.2 minimum to support DTLS (Datagram TLS). I used the testing repo to install recent versions of both **openssl** and **coturn**.
+
 `apt-get install openssl/stretch coturn/stretch`
 
 You should get validated checks regarding security protocols supported when restarting coturn : 
