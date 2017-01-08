@@ -8,9 +8,9 @@ A TURN (Traversal Using Relay NAT) server is a relay server used when peer-to-pe
 ## Install and configure coturn
 Coming soon
 
-## Configure jsxc for STUN
+## Configure sjsxc for STUN
 Coming soon
 
-## Configure jsxc for TURN
+## Configure sjsxc for TURN
 Coming soon, see [this project](https://gitlab.nomagic.fr/popi/jsxc-rtcpeerconfig) for a full howto to get sjsxc working with uwsgi and a python script in order to authenticate against a TURN's server API to use the relay.
 
