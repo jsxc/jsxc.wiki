@@ -13,6 +13,7 @@
 - [Debugging](https://github.com/jsxc/jsxc/wiki/Debugging)
 - [WebRTC](https://github.com/jsxc/jsxc/wiki/WebRTC-how-to)
 - [File transfer](https://github.com/jsxc/jsxc/wiki/File-transfer)
+- [Screen sharing](https://github.com/jsxc/jsxc/wiki/Screen-sharing)
 
 ## Owncloud
 - [Install ojsxc (owncloud)](https://github.com/sualko/jsxc/wiki/Install-ojsxc-(owncloud))
