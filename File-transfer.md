@@ -24,6 +24,9 @@ modules:
   mod_http_upload:
     docroot: "/ejabberd/upload"
     put_url: "https://@HOST@:5443/upload"
+    custom_headers:
+      "Access-Control-Allow-Origin": "*"
+      "Access-Control-Allow-Methods": "OPTIONS, HEAD, GET, PUT"
   ...
 ```
 
