@@ -4,6 +4,8 @@ In general JSXC supports currently data channels (WebRTC) and http upload for fi
 ### HTTP Upload
 To use http upload your server should support CORS. If it doesn't you have to proxy those request and add the CORS header by yourself as in the example shown.
 
+#### ejabberd Configuration
+
 Ejabberd [mod_http_upload](https://docs.ejabberd.im/admin/configuration/#modhttpupload):
 ```
 listen:
@@ -29,6 +31,8 @@ modules:
       "Access-Control-Allow-Methods": "OPTIONS, HEAD, GET, PUT"
   ...
 ```
+
+#### Prosody configuration
 
 Prosody [mod_http_upload](https://modules.prosody.im/mod_http_upload.html):
 ```
