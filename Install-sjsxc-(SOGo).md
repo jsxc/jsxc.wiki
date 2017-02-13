@@ -27,7 +27,7 @@ connect to your XMPP server.
 File **sjsxc.config.js** :
 ```
 /**
- * feel free to browse through ./jsxc/jsxc.js to see possible configurations options
+ * feel free to browse through ./jsxc/src/jsxc.options.js to see possible configurations options
  **/
 
 var sjsxc = {};
@@ -67,7 +67,7 @@ __a) Packed version:__
     [...]
 
     SOGoUIAdditionalJSFiles = (
-        "sjsxc/js/jsxc/lib/jquery.min.js", // only SOGo v3
+        "sjsxc/js/lib/jquery.min.js", // only SOGo v3
         "sjsxc/js/lib/jquery.ui.min.js",
         "sjsxc/js/jsxc/lib/jquery.slimscroll.js",
         "sjsxc/js/jsxc/lib/jquery.fullscreen.js",
@@ -87,7 +87,7 @@ __b) Nightly version:__
     [...]
 
     SOGoUIAdditionalJSFiles = (
-        "sjsxc/js/jsxc/lib/jquery.min.js", // only SOGo v3
+        "sjsxc/js/lib/jquery.min.js", // only SOGo v3
         "sjsxc/js/lib/jquery.ui.min.js",
         "sjsxc/js/jsxc/dev/lib/jquery.slimscroll.js",
         "sjsxc/js/jsxc/dev/lib/jquery.fullscreen.js",
@@ -136,4 +136,4 @@ Finally, JSXC core being all about **javascript**, you need to open your browser
 
 ### Next
 Once JSXC is well anchored in your SOGo interface and you have a fully functionnal OTR-capable integrated chat,
-it is now time to test and use **video chat** (coming soon).
+it is now time to test and use **video chat**.
