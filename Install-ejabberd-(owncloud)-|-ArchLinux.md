@@ -1,3 +1,8 @@
+:warning: **This manual is outdated!** :warning: 
+
+We are working on a more stable solution. To keep track of the development subscribe to [jsxc/ejabberd-cloud-auth](https://github.com/jsxc/ejabberd-cloud-auth).
+
+---
 This manual guides throw the installation and configuration of ejabberd as xmpp server without an ldap server.
 
 All settings are tested under ArchLinux with Nginx 1.9.7.
