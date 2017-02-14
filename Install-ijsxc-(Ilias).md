@@ -1,3 +1,6 @@
+:warning: **The Ilias version of JSXC is currently unmaintained** :warning: 
+
+---
 ### Get the code
 __a) Packed versions__
 
