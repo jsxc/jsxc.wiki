@@ -30,3 +30,6 @@
 
 ## WordPress
 - [Install wpjsxc (WordPress)](https://github.com/jsxc/jsxc/wiki/Install-jsxc-(WordPress))
+
+## Roundcube
+- [Install jsxc.roundcube](https://github.com/jsxc/jsxc.roundcube)
