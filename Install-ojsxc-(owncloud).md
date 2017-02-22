@@ -1,3 +1,5 @@
+:warning: JSXC assumes that you are using the same credentials for your *cloud and XMPP server.
+
 ### 1) Prepare system
 * [Apache](https://github.com/jsxc/jsxc/wiki/Prepare-apache)
 * [Install ejabberd on Ubuntu 12.04](https://github.com/jsxc/jsxc/wiki/Install-ejabberd-(owncloud)-%7C-Ubuntu-12.04)
