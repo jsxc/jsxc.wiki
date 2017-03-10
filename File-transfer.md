@@ -54,13 +54,13 @@ Apache:
            Header always set Access-Control-Allow-Origin "*"
            Header always set Access-Control-Allow-Headers "Content-Type"
            Header always set Access-Control-Allow-Methods "OPTIONS, PUT, GET"
+
+           RewriteEngine On
+
+           # modify status code of preflight request
+           RewriteCond %{REQUEST_METHOD} OPTIONS
+           RewriteRule ^(.*)$ $1 [R=200,L]
         </Location>
-
-        RewriteEngine On
-
-        # modify status code of preflight request
-        RewriteCond %{REQUEST_METHOD} OPTIONS
-        RewriteRule ^(.*)$ $1 [R=200,L]
 
         SSLProxyEngine on
 
