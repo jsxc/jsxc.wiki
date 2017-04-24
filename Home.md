@@ -11,7 +11,7 @@
 - [Variables](https://github.com/jsxc/jsxc/wiki/Variables)
 - [Contributor Guide](https://github.com/jsxc/jsxc/wiki/Contributor-Guide)
 - [Debugging](https://github.com/jsxc/jsxc/wiki/Debugging)
-- [WebRTC](https://github.com/jsxc/jsxc/wiki/WebRTC-how-to) (STUN/TURN server)
+- [WebRTC (STUN/TURN server)](https://github.com/jsxc/jsxc/wiki/WebRTC-how-to)
 - [File transfer](https://github.com/jsxc/jsxc/wiki/File-transfer)
 - [Screen sharing](https://github.com/jsxc/jsxc/wiki/Screen-sharing)
 
