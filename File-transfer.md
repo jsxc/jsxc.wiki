@@ -32,6 +32,7 @@ modules:
       "Access-Control-Allow-Headers": "Content-Type"
   ...
 ```
+:warning: Ejabberd ignores custom headers if your put url is different from your xmpp domain. See [processone/ejabberd#1482](https://github.com/processone/ejabberd/issues/1482).
 
 #### Prosody configuration
 
