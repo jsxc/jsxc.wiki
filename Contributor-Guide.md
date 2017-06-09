@@ -5,11 +5,13 @@ You found a bug in a stable release of JSXC? Please open a new issue for it on o
 
 Please provide the following points in your issue:
 - Which jsxc version number do you use?
-- In which system do you use jsxc? (e.g. owncloud, sogo, ...)
+- In which system do you use jsxc? (e.g. nextcloud, sogo, ...)
 - Can you reproduce your issue? If yes, how?
 - Which browser and browser version do you use?
 - Do you have any browser plugins enabled?
-- Do you see any errors in your javascript console?
+- Do you see any errors in your javascript console (ctrl+shift+I)?
+- Which messages appear in your javascript console if you enable [debugging](https://github.com/jsxc/jsxc/wiki/Debugging)?
+- Do you have any related entries in your XMPP server log or your host system (e.g. nextcloud, sogo, ...)?
 
 ## Contribute code
 You find detailed information in our [developer notes](https://github.com/jsxc/jsxc/wiki/Developer-notes), but the following steps describes the general process.
