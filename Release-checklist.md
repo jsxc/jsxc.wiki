@@ -1,0 +1,15 @@
+- update change log
+- update translation `wti pull --all`
+- create build
+  - increase version number
+  - run `grunt build:release`
+  - create signed commit `git add build/ && git commit -a -S`
+  - sign build package `gpg --detach-sign archive/BUILD`
+- update documentation
+  - wiki
+  - website
+- publish to app store, npm and similar
+- announce new release
+  - blog post
+  - twitter
+  - mailing list
