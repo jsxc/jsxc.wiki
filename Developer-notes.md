@@ -76,7 +76,7 @@ All commands with a star are also available in every app.
 - <code>grunt build</code>* builds a developer build into <code>dev/</code>
 - <code>grunt build:prerelease</code>* builds a pre-release into <code>build/</code> (no changelog entry required and does not update documentation)
 - <code>grunt build:release</code>* builds a release into <code>build/</code>
-- <code>grunt commit</code> Validates code (should be run as pre-commit hook)
+- <code>grunt pre-commit</code> Validates code (should be run as pre-commit hook)
 
 ### Core Structure
 - <code>build/</code> Pre- and stable builds go here. **Never change something by hand**
