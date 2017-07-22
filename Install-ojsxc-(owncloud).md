@@ -16,8 +16,8 @@ Go to your owncloud apps page (e.g. http://localhost/owncloud/index.php/settings
 Go to the owncloud admin page:
 
 <dl>
-	<dt>BOSH url</dt>
-	<dd>The url to your bosh server (e.g. <code>/http-bind/</code>). Please beware of the same-origin-policy. If your XMPP server doesn't reside on the same host as your OwnCloud, use the Apache ProxyRequest as described in our <a href="https://github.com/jsxc/jsxc/wiki/Prepare-apache">prepare Apache guide</a>.
+	<dt>BOSH URL</dt>
+	<dd>The URL to your bosh server (e.g. <code>/http-bind/</code>). Please be aware of the same-origin-policy. If your XMPP server doesn't reside on the same host as your OwnCloud, use the Apache ProxyRequest as described in our <a href="https://github.com/jsxc/jsxc/wiki/Prepare-apache">prepare Apache guide</a>.
 	</dd>
 
 	<dt>XMPP domain</dt>
