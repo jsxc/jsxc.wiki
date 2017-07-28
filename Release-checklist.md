@@ -8,6 +8,7 @@
 - update documentation
   - wiki
   - website
+- update example
 - publish to app store, npm and similar
 - announce new release
   - blog post
