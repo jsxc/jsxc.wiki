@@ -1,5 +1,6 @@
 - update change log
 - update translation `wti pull --all`
+- update example
 - create build
   - increase version number
   - run `grunt build:release`
@@ -8,7 +9,6 @@
 - update documentation
   - wiki
   - website
-- update example
 - publish to app store, npm and similar
 - announce new release
   - blog post
