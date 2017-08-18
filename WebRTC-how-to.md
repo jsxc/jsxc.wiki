@@ -73,5 +73,6 @@ turnadmin --db /var/lib/turn/turndb -r example.com --set-secret=XXXXXXXXXXXX
 _note : from what I gathered, the user password is not used for ephemeral credentials, only for long-term credentials, which are **not secure**_.
 
 ## Resources
+* [WebRTC Troubleshooter](https://test.webrtc.org) tests all your WebRTC parameter, like Camera, Network or Connectivity.
 * [Trickle ICE](https://webrtc.github.io/samples/src/content/peerconnection/trickle-ice/) can be used to check general STUN/TURN server availability and functioning.
 * [NAT-Analyzer](http://nattest.net.in.tum.de/) is a tool to check your NAT type (full cone, symmetric etc.) Requires Java.
