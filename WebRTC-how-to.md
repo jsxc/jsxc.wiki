@@ -72,6 +72,37 @@ turnadmin --db /var/lib/turn/turndb -r example.com --set-secret=XXXXXXXXXXXX
 ```
 _note : from what I gathered, the user password is not used for ephemeral credentials, only for long-term credentials, which are **not secure**_.
 
+## Configure STUN/TURN server in JSXC
+
+### Static
+You can pass your STUN/TURN configuration directly to JSXC as init option with the key `RTCPeerConfig.iceServers` using the format described in the [W3C WebRTC working draft](https://www.w3.org/TR/webrtc/#rtciceserver-dictionary).
+
+```
+RTCPeerConfig: {
+   /** ICE servers like defined in http://www.w3.org/TR/webrtc/#idl-def-RTCIceServer */
+   iceServers: [{
+      urls: ['stun:stun.domain1.org', 'stun:stun.domain2.org']
+   },
+   {
+      urls: 'turn:turn.domain3.org',
+      username: 'user',
+      credential: 'pass'
+   }]
+}
+```
+
+### Dynamic
+If you like to generate STUN/TURN parameters on the fly, just pass `RTCPeerConfig.url` as init option to JSXC. The endpoint has to respond with a JSON encoded representation of [RTCPeerConfig](https://github.com/jsxc/jsxc/blob/master/src/jsxc.lib.options.js#L244).
+
+```
+RTCPeerConfig: {
+   url: '/getWebRTCConfig.php',
+
+   /** If true, jsxc send cookies when requesting RTCPeerConfig from the url above */
+   withCredentials: false,
+}
+```
+
 ## Resources
 * [WebRTC Troubleshooter](https://test.webrtc.org) tests all your WebRTC parameter, like Camera, Network or Connectivity.
 * [Trickle ICE](https://webrtc.github.io/samples/src/content/peerconnection/trickle-ice/) can be used to check general STUN/TURN server availability and functioning.
