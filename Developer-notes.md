@@ -22,8 +22,9 @@ We use [npm](https://www.npmjs.com/) and [grunt](http://gruntjs.com/) to concate
 
 These build steps have been tested on Ubuntu 16.04 LTS and Ubuntu 17.04.
 ```
-sudo apt install python-software-properties nodejs nodejs-legacy npm
+sudo apt install python-software-properties nodejs nodejs-legacy npm ruby
 sudo npm install -g grunt bower
+sudo gem install scss_lint
 ```
 
 To build the project, just run `make` in its top-level directory.
@@ -39,6 +40,7 @@ cp pre-commit .git/hooks/
 cd jsxc.APPNAME
 cp js/jsxc/pre-commit .git/modules/js/jsxc/hooks/
 ```
+and then run `composer install`.
 
 Now you are ready for development.
 
