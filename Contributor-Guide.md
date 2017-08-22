@@ -24,7 +24,7 @@ You find detailed information in our [developer notes](https://github.com/jsxc/j
 A good way to get familiar with JSXC to work on a [starter issue](https://github.com/jsxc/jsxc/issues?q=is%3Aissue+is%3Aopen+label%3Astarter).
 
 ## Translate JSXC into your language
-JSXC is currently translated into [7 languages](https://webtranslateit.com/en/projects/10365-JSXC/project_locales) and we are always looking for new translators, which add new or complete existing languages. Interested? [Request an invitation](https://webtranslateit.com/en/projects/10365-JSXC/invitation_request).
+JSXC is currently translated into [13 languages](https://webtranslateit.com/en/projects/10365-JSXC/project_locales) and we are always looking for new translators, which add new or complete existing languages. Interested? [Request an invitation](https://webtranslateit.com/en/projects/10365-JSXC/invitation_request).
 
 ![Translation Statistic](https://webtranslateit.com/api/projects/Ezawdy9FtjrE-oX4MmKOEQ/charts.png)
 
