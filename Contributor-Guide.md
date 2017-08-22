@@ -21,6 +21,8 @@ You find detailed information in our [developer notes](https://github.com/jsxc/j
 3. Commit your changes and push your created branch to your fork
 4. Open a new pull request into our master branch
 
+A good way to get familiar with JSXC to work on a [starter issue](https://github.com/jsxc/jsxc/issues?q=is%3Aissue+is%3Aopen+label%3Astarter).
+
 ## Translate JSXC into your language
 JSXC is currently translated into [7 languages](https://webtranslateit.com/en/projects/10365-JSXC/project_locales) and we are always looking for new translators, which add new or complete existing languages. Interested? [Request an invitation](https://webtranslateit.com/en/projects/10365-JSXC/invitation_request).
 
