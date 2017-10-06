@@ -13,10 +13,10 @@ Your folder structure should now look like:
 
 jsxc.example/
 - jsxc/
-- css/
- - jsxc.example.css
-- js/
- - jsxc.example.js
+    - css/
+        - jsxc.example.css
+    - js/
+        - jsxc.example.js
 
 ## 1 Include
 Now include all these files in your template:
