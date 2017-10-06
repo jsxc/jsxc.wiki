@@ -11,12 +11,12 @@ Obviously you need a running [web server](http://www.webdevelopersnotes.com/host
 
 Your folder structure should now look like:
 
-jsxc.example/
-- jsxc/
-    - css/
-        - jsxc.example.css
-    - js/
-        - jsxc.example.js
+- jsxc.example/
+    - jsxc/
+        - css/
+            - jsxc.example.css
+        - js/
+            - jsxc.example.js
 
 ## 1 Include
 Now include all these files in your template:
