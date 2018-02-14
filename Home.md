@@ -17,7 +17,7 @@
 
 ## Owncloud / Nextcloud
 - [Install ojsxc (owncloud/nextcloud)](https://github.com/sualko/jsxc/wiki/Install-ojsxc-(owncloud))
-- [Install ejabberd (owncloud/nextcloud) | Ubuntu 12.04](https://github.com/jsxc/jsxc/wiki/Install-ejabberd-(owncloud)-%7C-Ubuntu-12.04)
+- [Install ejabberd (owncloud/nextcloud) | Ubuntu](https://github.com/jsxc/jsxc/wiki/Install-ejabberd-(owncloud)-%7C-Ubuntu-12.04)
 - [Install ejabberd (owncloud/nextcloud) | ArchLinux](https://github.com/jsxc/jsxc/wiki/Install-ejabberd-(owncloud)-%7C-ArchLinux)
 - [Debugging with Owncloud](https://github.com/jsxc/jsxc/wiki/Owncloud-Debugging)
 - [External API](https://github.com/jsxc/jsxc/wiki/External-Cloud-API)
