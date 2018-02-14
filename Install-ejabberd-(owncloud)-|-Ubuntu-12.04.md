@@ -1,6 +1,6 @@
 :warning: **This manual is outdated!** :warning: 
 
-We are working on a more stable solution. To keep track of the development subscribe to [jsxc/ejabberd-cloud-auth](https://github.com/jsxc/ejabberd-cloud-auth).
+Check [*ejabberd-cloud-auth*](https://github.com/jsxc/ejabberd-cloud-auth/wiki) or [Modern *ejabberd* configuration](https://netfuture.ch/2017/09/modern-ejabberd-configuration/) instead.
 
 ---
 
