@@ -12,3 +12,11 @@ My setup:
 * DB: [MySQL](https://www.mysql.com/downloads/) Community Edition;
 
 ***
+
+**# Step 1**
+Make a folder called www on any drive outside Inetpub. This will make your life more easy for editing instead of having to be in admin mode all the time, security, and backing up.
+
+Change security permissions to allow the user IIS_IURS Read and Execute permissions, depending on what you are doing some subfolders or files might need write access to.
+
+![WWW-Permissions](https://s25.postimg.org/byfhstsan/www-permissions.png)
+
