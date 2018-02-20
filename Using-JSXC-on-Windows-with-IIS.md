@@ -82,10 +82,10 @@ Or just creating a text file using notepad and saving it in your bosh or http-bi
 I used the GUI to make the server variables needed for this ReWrite to work, and used notepad to actually write the config file provided by @skyfox675 in the provided [sample](https://github.com/jsxc/jsxc/issues/353#issuecomment-366457031).
 
 You need to create some server variables:
-HTTP_X_FORWARDED_PROTO
-HTTP_X_FORWARDED_HOST
-HTTP_X_FORWARDED_PORT
-ORIGINAL_HOST21
+1. HTTP_X_FORWARDED_PROTO
+2. HTTP_X_FORWARDED_HOST
+3. HTTP_X_FORWARDED_PORT
+4. ORIGINAL_HOST21
 
 ![Server-Variables-Location](https://s25.postimg.org/mldwbt2mn/server-variables-location.png)
 
