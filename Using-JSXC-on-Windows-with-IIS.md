@@ -3,6 +3,7 @@ Draft just in case I hit backspace or something.
 My setup:
 * OS: Windows Server 2016 Data Center (Can be used with any OS that supports IIS);
 * WWW Server: IIS 10;
+* * IIS [Web Platform Installer](https://www.microsoft.com/web/downloads/platform.aspx) v5;
 * * IIS [Application Request Routing](https://www.iis.net/downloads/microsoft/application-request-routing) for reverse proxy;
 * * IIS [URL ReWrite](https://www.iis.net/downloads/microsoft/url-rewrite) for reverse proxy;
 * DNS Server: [BIND9](https://www.isc.org/downloads/bind/) to create internal domains;
