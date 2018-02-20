@@ -142,4 +142,8 @@ So for every single application you use JSXC client in with ejjaberd server, you
 
 Doing this also allows you to not have to create more bindings in IIS for your website aka virtual-host causing other issues. My only bindings on IIS for the site I have JSXC running on is port 80 and 443, and I redirect all to 443.
 
+And you are done and things should be working??? lol I hope.
+
+***
+
 There are lots of other details I did not go into, because I'm not here to teach you to install windows, IIS, php, or other, if you are at the level of I want to use JSXC on your webserver, I assume you already know many things about the technology you are using to install, configure, and test.
