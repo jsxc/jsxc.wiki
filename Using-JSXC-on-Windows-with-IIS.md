@@ -54,3 +54,7 @@ By now you should of setup something like roundcube webmail, nextcloud, or owncl
 You have to click on the server itself in the IIS Manager on the left, if you have installed Application Routing and Request you should see Application Routing and Request Cache as an icon on the right, double click the icon.
 
 ![IIS-Proxy-Location](https://s25.postimg.org/5kv02y2e7/iis-proxy-location.png)
+
+Now that you have Application Routing and Request Cache open, look to the right you should see "Server Proxy Settings".
+
+![Server-Proxy-Location-Settings](https://s25.postimg.org/sz2zevs1b/iis-proxy-location-settings.png)
