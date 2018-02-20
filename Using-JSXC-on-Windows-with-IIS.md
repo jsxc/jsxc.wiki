@@ -43,4 +43,4 @@ Create a folder call domain.com in your www folder and dump the JSXC files in th
 
 Very important create another folder called bosh or http-bind in your domain.com folder, this will be used to create the reverse proxy to allow JSXC XMPP Client to talk with the ejabberd XMPP Server.
 
-By now you should of setup something like roundcube webmail, nextcloud, or owncloud to allow you to use JSXC as a plugin/addon, if not you will have to make your own little php app to allow you to even use JSXC. Just follow the [JSXC installation](https://www.jsxc.org/installation.html) section, and pay attention to the "[Do you want to integrate JSXC into your own web application](https://github.com/jsxc/jsxc/wiki/Install-jsxc)".
+By now you should of setup something like roundcube webmail, nextcloud, or owncloud to allow you to use JSXC as a plugin/addon, if not you will have to make your own little html or php app to allow you to even use JSXC. Just follow the [JSXC installation](https://www.jsxc.org/installation.html) section, and pay attention to the "[Do you want to integrate JSXC into your own web application](https://github.com/jsxc/jsxc/wiki/Install-jsxc)".
