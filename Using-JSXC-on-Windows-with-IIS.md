@@ -23,6 +23,8 @@ Make sure your OS, IIS, php, MySQL, Web Application Platform, Application Reques
 
 Install ejabberd XMPP Server on the same machine, just follow the steps in the installer, once it ask you for host name you can put domain.com or wtv domain you plan on using for testing. Run the Start ejabberd shortcut created by the installer on the desktop. Your web browser will open and say the ejabberd has started if all went well. Login to the admin page http://localhost:5280/admin/ with the user/pwd you typed in the ejabberd installer. You can use this admin page to create more users but for now we can do testing with your admin@domain.com account created during installation of ejabberd.
 
+**Very important "Once ejabberd is installed and running, open up your web browser and test "http://localhost:5280/http-bind/" or "http://localhost:5280/bosh/" (they both do the same thing) to confirm they are accessible and working".**
+
 **# Step 2**
 
 Make a folder called www on any drive outside Inetpub. This will make your life more easy for editing instead of having to be in admin mode all the time, security, and backing up.
@@ -49,7 +51,7 @@ By now you should of setup something like roundcube webmail, nextcloud, or owncl
 
 **# Step 4**
 
-**Very important "Enabling IIS as a proxy server using ARR and URL ReWrite".**
+**Very important "Enabling IIS as a proxy server using ARR".**
 
 You have to click on the server itself in the IIS Manager on the left, if you have installed Application Routing and Request you should see Application Routing and Request Cache as an icon on the right, double click the icon.
 
@@ -62,3 +64,9 @@ Now that you have Application Routing and Request Cache open, look to the right 
 Don't worry about all the settings on this page, they can be left to default, all you need to do is enable it and click apply on the right.
 
 ![Enable-Proxy](https://s25.postimg.org/byk36a7b3/enable-proxy.png)
+
+***
+
+**# Step 5**
+
+**Very important "Setting up the Web.config file with rules for URL ReWrite".**
