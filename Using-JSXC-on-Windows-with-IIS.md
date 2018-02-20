@@ -94,6 +94,8 @@ You need to create some server variables:
 So now travel to Windows File Explorer to "C:\www\domain.com\http-bind" or C:\www\domain.com\bosh" and create a web.config file if there is none. You can use notepad these files are just text files in the end. Put this text in your new config file, if there was one already created just add this into it by modifying what IIS generated. I hope you know what config files are and how to use them they end up just being xml being just text lol. Don't forget to edit the host variable to be your domain, in the example I have it set to domain.com on the inboundrule, and for the outboundrule there is a "/(http-bind)" you could do "/(bosh)"if you wanted.
 
 ```
+<!-- THANKS TO @skyfox675 for providing a sample -->
+<!-- I modified the sample to fit my needs and versions -->
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration>
     <system.webServer>
