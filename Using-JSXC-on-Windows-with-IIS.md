@@ -37,7 +37,7 @@ Change security permissions to allow the user IIS_IURS Read and Execute permissi
 
 **# Step 3**
 
-Decide now if you want JSXC to be a domain or subdomain. Just to be clean I name my folders like domain.com for a folder/domain or sub.domain.com for a folder/subdomain. I'll be using domain.com for the example.
+Decide now if you want JSXC to be a domain or subdomain. Just to be clean, I name my folders like domain.com for a folder/domain or sub.domain.com for a folder/subdomain aka "C:\www\domain.com\" or "C:\www\sub.domain.com". I'll be using domain.com for the example.
 
 Create a folder call domain.com in your www folder and dump the JSXC files in this folder. Configure your JSXC install. I'm only using the internal database for JSXC and ejabberd.
 
