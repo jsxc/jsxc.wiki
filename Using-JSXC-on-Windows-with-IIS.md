@@ -55,6 +55,10 @@ You have to click on the server itself in the IIS Manager on the left, if you ha
 
 ![IIS-Proxy-Location](https://s25.postimg.org/5kv02y2e7/iis-proxy-location.png)
 
-Now that you have Application Routing and Request Cache open, look to the right you should see "Server Proxy Settings".
+Now that you have Application Routing and Request Cache open, look to the right you should see "Server Proxy Settings" so single click it.
 
 ![Server-Proxy-Location-Settings](https://s25.postimg.org/sz2zevs1b/iis-proxy-location-settings.png)
+
+Don't worry about all the settings on this page, they can be left to default, all you need to do is enable it and click apply on the right.
+
+![Enable-Proxy](https://s25.postimg.org/byk36a7b3/enable-proxy.png)
