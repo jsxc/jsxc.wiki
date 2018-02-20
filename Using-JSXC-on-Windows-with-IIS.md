@@ -23,7 +23,7 @@ Make sure your OS, IIS, php, MySQL, Web Application Platform, Application Reques
 
 Install ejabberd XMPP Server on the same machine, just follow the steps in the installer, once it ask you for host name you can put domain.com or wtv domain you plan on using for testing. Run the Start ejabberd shortcut created by the installer on the desktop. Your web browser will open and say the ejabberd has started if all went well. Login to the admin page http://localhost:5280/admin/ with the user/pwd you typed in the ejabberd installer. You can use this admin page to create more users but for now we can do testing with your admin@domain.com account created during installation of ejabberd.
 
-**Very important "Once ejabberd is installed and running, open up your web browser and test "http://localhost:5280/http-bind/" or "http://localhost:5280/bosh/" (they both do the same thing) to confirm they are accessible and working".**
+**Very important "Once ejabberd is installed and running, open up your web browser and test "http://localhost:5280/http-bind/" or "http://localhost:5280/bosh/" (they both do the same thing) to confirm they are accessible and working. This is what we are going to create a URL ReWrite rule or aka alias for using reverse proxy".**
 
 **# Step 2**
 
