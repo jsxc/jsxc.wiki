@@ -34,3 +34,6 @@
 
 ## Roundcube
 - [Install jsxc.roundcube](https://github.com/jsxc/jsxc.roundcube)
+
+## Windows and IIS
+- [Run JSXC on IIS](https://github.com/jsxc/jsxc/wiki/Using-JSXC-on-Windows-with-IIS)
