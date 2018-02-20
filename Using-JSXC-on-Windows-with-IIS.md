@@ -43,7 +43,7 @@ Change security permissions to allow the user IIS_IURS Read and Execute permissi
 
 Decide now if you want JSXC to be a domain or subdomain. Just to be clean, I name my folders like domain.com for a folder/domain or sub.domain.com for a folder/subdomain aka "C:\www\domain.com\" or "C:\www\sub.domain.com". I'll be using domain.com for the example.
 
-Create a folder call domain.com in your www folder and dump the JSXC files in this folder. Configure your JSXC install. I'm only using the internal database for JSXC and ejabberd.
+Create a folder called domain.com in your www folder and dump the JSXC files in this folder. Configure your JSXC install. I'm only using the internal database for the ejabberd server.
 
 **Very important create another folder called bosh or http-bind in your domain.com folder, this will be used to create the reverse proxy to allow JSXC XMPP Client to talk with the ejabberd XMPP Server. It will also store a Web.config file that actually has the settings to do the reverse proxy. So your link would be http://domain.com/bosh/ or http://domain.com/http-bind/" wtv you decided ejabbered works with both links using /bosh/ or /http-bind/ same as JSXC does.** -- I would like to thank @skyfox675 for the help on this one and showing his config file sample, because I had never done proxies using IIS before.
 
