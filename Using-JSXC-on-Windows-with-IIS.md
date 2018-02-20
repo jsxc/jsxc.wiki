@@ -8,3 +8,4 @@ My setup:
 * DNS Server: [BIND9](https://www.isc.org/downloads/bind/) to create internal domains;
 * php: [v7.2.2](http://windows.php.net/download) for Windows;
 * XMPP Server: [ejabberd](https://www.ejabberd.im) v18.01;
+* DB: [MySQL](https://www.mysql.com/downloads/) Community Edition;
