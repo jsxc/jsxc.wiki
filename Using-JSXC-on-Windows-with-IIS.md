@@ -90,3 +90,54 @@ You need to create some server variables:
 ![Server-Variables-Location](https://s25.postimg.org/mldwbt2mn/server-variables-location.png)
 
 ![Server-Variables](https://s25.postimg.org/ic969n733/server-variables.png)
+
+So now travel to Windows File Explorer to "C:\www\domain.com\http-bind" or C:\www\domain.com\bosh" and create a web.config file if there is none. You can use notepad these files are just text files in the end. Put this text in your new config file, if there was one already created just add this into it by modifying what IIS generated. I hope you know what config files are and how to use them they end up just being xml being just text lol. Don't forget to edit the host variable to be your domain, in the example I have it set to domain.com on the inboundrule, and for the outboundrule there is a "/(http-bind)" you could do "/(bosh)"if you wanted.
+
+`
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <system.webServer>
+        <rewrite>
+            <rules>
+                <rule name="ReverseProxyInboundRuleBOSH" stopProcessing="true">
+                    <match url="(.*)" />
+                    <action type="Rewrite" url="http://localhost:5280/bosh/{R:1}" appendQueryString="true" />
+                    <serverVariables>
+                        <set name="ORIGINAL_HOST21" value="{HTTP_HOST}" />
+                        <set name="HTTP_X_FORWARDED_PROTO" value="https" />
+                        <set name="HTTP_X_FORWARDED_PORT" value="5443" />
+                        <set name="HTTP_X_FORWARDED_HOST" value="domain.com" />
+                    </serverVariables>
+                </rule>
+            </rules>
+            <outboundRules>
+                <rule name="ReverseProxyOutboundRuleBOSH" preCondition="ResponseIsHtml1">
+                    <match filterByTags="A, Form, Img" serverVariable="RESPONSE_LOCATION" pattern="^http://[^/]+/(.*)" />
+                    <action type="Rewrite" value="http://{ORIGINAL_HOST21}/{C:1}/{R:1}" />
+                    <conditions>
+                        <add input="{ORIGINAL_HOST21}" pattern=".+" />
+                        <add input="{URL}" pattern="^/(http-bind)" />
+                    </conditions>
+                </rule>
+                <preConditions>
+                    <remove name="ResponseIsHtml1" />
+                    <preCondition name="ResponseIsHtml1">
+                        <add input="{RESPONSE_CONTENT_TYPE}" pattern="^text/html" />
+                        <add input="{RESPONSE_STATUS}" pattern="3\d\d" />
+                    </preCondition>
+                </preConditions>
+            </outboundRules>
+        </rewrite>
+        <httpErrors errorMode="DetailedLocalOnly" />
+        <directoryBrowse enabled="false" />
+    </system.webServer>
+</configuration>
+`
+
+What all this does is convert http://domain.com/http-bind/ from the web server side to http://localhost:5280/http-bind" on the ejabberd xmpp server side on the same machine, could be a different machine if you wanted.
+
+So for every single application you use JSXC client in with ejjaberd server, you would tell it your xmpp server is located at http://domain.com/http-bind/ so the local machine and remote machines can find the xmpp server, if you would not do this and only did localhost, the remote machines would never find the xmpp server because locally to themselves there is no server.
+
+Doing this also allows you to not have to create more bindings in IIS for your website aka virtual-host causing other issues. My only bindings on IIS for the site I have JSXC running on is port 80 and 443, and I redirect all to 443.
+
+There are lots of other details I did not go into, because I'm not here to teach you to install windows, IIS, php, or other, if you are at the level of I want to use JSXC on your webserver, I assume you already know many things about the technology you are using to install, configure, and test.
