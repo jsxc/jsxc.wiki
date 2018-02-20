@@ -25,6 +25,8 @@ Install ejabberd XMPP Server on the same machine, just follow the steps in the i
 
 **Very important "Once ejabberd is installed and running, open up your web browser and test "http://localhost:5280/http-bind/" or "http://localhost:5280/bosh/" (they both do the same thing) to confirm they are accessible and working. This is what we are going to create a URL ReWrite rule or aka alias for using reverse proxy".**
 
+***
+
 **# Step 2**
 
 Make a folder called www on any drive outside Inetpub. This will make your life more easy for editing instead of having to be in admin mode all the time, security, and backing up.
