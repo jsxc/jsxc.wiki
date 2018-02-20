@@ -103,7 +103,7 @@ So now travel to Windows File Explorer to "C:\www\domain.com\http-bind" or C:\ww
             <rules>
                 <rule name="ReverseProxyInboundRuleBOSH" stopProcessing="true">
                     <match url="(.*)" />
-                    <action type="Rewrite" url="http://localhost:5280/bosh/{R:1}" appendQueryString="true" />
+                    <action type="Rewrite" url="http://localhost:5280/http-bind/{R:1}" appendQueryString="true" />
                     <serverVariables>
                         <set name="ORIGINAL_HOST21" value="{HTTP_HOST}" />
                         <set name="HTTP_X_FORWARDED_PROTO" value="https" />
@@ -136,7 +136,7 @@ So now travel to Windows File Explorer to "C:\www\domain.com\http-bind" or C:\ww
 </configuration>
 ```
 
-What all this does is convert http://domain.com/http-bind/ from the web server side to http://localhost:5280/http-bind" on the ejabberd xmpp server side on the same machine, could be a different machine if you wanted.
+What all this does is convert http://domain.com/http-bind/ from the web server side to http://localhost:5280/http-bind" on the ejabberd xmpp server side on the same machine, could be a different machine if you wanted. This also terminates https if you are using it at the IIS server, but that's another issues for another time.
 
 So for every single application you use JSXC client in with ejjaberd server, you would tell it your xmpp server is located at http://domain.com/http-bind/ so the local machine and remote machines can find the xmpp server, if you would not do this and only did localhost, the remote machines would never find the xmpp server because locally to themselves there is no server.
 
