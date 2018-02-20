@@ -19,6 +19,8 @@ My setup:
 
 Make sure your OS, IIS, php, MySQL, Web Application Platform, Application Request Routing, and URL ReWrite module are installed, configured, and working. If you plan on actually testing this outside of localhost, don't forget to open your firewall ports on the server, port forwarding in the router, and to actually get a domain instead of making make internal ones local to the server using BIND9 DNS server or any other DNS server or even just using the host file.
 
+Install ejabberd XMPP Server on the same machine, just follow the steps in the installer, once it ask you for host name you can put domain.com or wtv domain you plan on using for testing.
+
 **# Step 2**
 
 Make a folder called www on any drive outside Inetpub. This will make your life more easy for editing instead of having to be in admin mode all the time, security, and backing up.
