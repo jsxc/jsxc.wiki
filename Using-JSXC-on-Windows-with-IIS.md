@@ -1,4 +1,4 @@
-Draft just in case I hit backspace or something.
+I'm not going to go in full details yet on how to fully setup each point.
 
 My setup:
 * OS: Windows Server 2016 Data Center (Can be used with any OS that supports IIS);
@@ -10,3 +10,5 @@ My setup:
 * php: [v7.2.2](http://windows.php.net/download) for Windows;
 * XMPP Server: [ejabberd](https://www.ejabberd.im) v18.01;
 * DB: [MySQL](https://www.mysql.com/downloads/) Community Edition;
+
+***
