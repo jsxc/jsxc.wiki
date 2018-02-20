@@ -44,3 +44,13 @@ Create a folder call domain.com in your www folder and dump the JSXC files in th
 **Very important create another folder called bosh or http-bind in your domain.com folder, this will be used to create the reverse proxy to allow JSXC XMPP Client to talk with the ejabberd XMPP Server. It will also store a Web.config file that actually has the settings to do the reverse proxy. So your link would be http://domain.com/bosh/ or http://domain.com/http-bind/" wtv you decided ejabbered works with both links using /bosh/ or /http-bind/ same as JSXC does.** -- I would like to thank @skyfox675 for the help on this one and showing his config file sample, because I had never done proxies using IIS before.
 
 By now you should of setup something like roundcube webmail, nextcloud, or owncloud to allow you to use JSXC as a plugin/addon, if not you will have to make your own little html or php app to allow you to even use JSXC. Just follow the [JSXC installation](https://www.jsxc.org/installation.html) section, and pay attention to the "[Do you want to integrate JSXC into your own web application](https://github.com/jsxc/jsxc/wiki/Install-jsxc)".
+
+***
+
+**# Step 4**
+
+**Very important "Enabling IIS as a proxy server using ARR and URL ReWrite".**
+
+You have to click on the server itself in the IIS Manager on the left, if you have installed Application Routing and Request you should see Application Routing and Request Cache as an icon on the right, double click the icon.
+
+![IIS-Proxy-Location](https://s25.postimg.org/5kv02y2e7/iis-proxy-location.png)
