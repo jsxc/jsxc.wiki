@@ -2,7 +2,7 @@ I'm not going to go in full details yet on how to fully setup each point.
 
 I actually have a domain, and SSL certificates that I created using Let's Encrypt, and I'm using https for my entire setup. So this might things tricky for you if you are only using http with no actual domain at all, but http://localhost/ should just be fine I think??? lol.
 
-I will assume for the most part you do have some knowledge and experience with IIS, php, MySQL, permissions, configuration files, and etc...
+I will assume for the most part you do have some knowledge and experience with IIS, php, MySQL, permissions, configuration files, and etc... You can search online using Google or other for "How to secure IIS", "How to secure wtv".
 
 My setup:
 * OS: Windows Server 2016 Data Center (Can be used with any OS that supports IIS);
