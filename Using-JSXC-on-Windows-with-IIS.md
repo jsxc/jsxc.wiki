@@ -93,7 +93,7 @@ You need to create some server variables:
 
 So now travel to Windows File Explorer to "C:\www\domain.com\http-bind" or C:\www\domain.com\bosh" and create a web.config file if there is none. You can use notepad these files are just text files in the end. Put this text in your new config file, if there was one already created just add this into it by modifying what IIS generated. I hope you know what config files are and how to use them they end up just being xml being just text lol. Don't forget to edit the host variable to be your domain, in the example I have it set to domain.com on the inboundrule, and for the outboundrule there is a "/(http-bind)" you could do "/(bosh)"if you wanted.
 
-`
+```
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration>
     <system.webServer>
@@ -132,7 +132,7 @@ So now travel to Windows File Explorer to "C:\www\domain.com\http-bind" or C:\ww
         <directoryBrowse enabled="false" />
     </system.webServer>
 </configuration>
-`
+```
 
 What all this does is convert http://domain.com/http-bind/ from the web server side to http://localhost:5280/http-bind" on the ejabberd xmpp server side on the same machine, could be a different machine if you wanted.
 
