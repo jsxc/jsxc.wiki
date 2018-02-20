@@ -42,3 +42,5 @@ Decide now if you want JSXC to be a domain or subdomain. Just to be clean, I nam
 Create a folder call domain.com in your www folder and dump the JSXC files in this folder. Configure your JSXC install. I'm only using the internal database for JSXC and ejabberd.
 
 Very important create another folder called bosh or http-bind in your domain.com folder, this will be used to create the reverse proxy to allow JSXC XMPP Client to talk with the ejabberd XMPP Server.
+
+My now you should of setup something like roundcube webmail, nextcloud, or own cloud to allow you to use JSXC, if not you will have to make your own little php app to allow you to even use JSXC. Just follow the [JSXC installation](https://www.jsxc.org/installation.html) section, and pay attention to the "[Do you want to integrate JSXC into your own web application](https://github.com/jsxc/jsxc/wiki/Install-jsxc)".
