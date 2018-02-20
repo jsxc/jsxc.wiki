@@ -77,5 +77,5 @@ You can do this two ways either using IIS Manager, expand your website/domain.co
 
 Or just creating a text file using notepad and saving it in your bosh or http-bind folder calling Web and saving it as a config file not a txt file making it be "Web.config".
 
-I used the GUI to make the server variables needed for this ReWrite to work, and used notepad to actually write the config file provided by @skyfox675 in the provided [https://github.com/jsxc/jsxc/issues/353#issuecomment-366457031](sample).
+I used the GUI to make the server variables needed for this ReWrite to work, and used notepad to actually write the config file provided by @skyfox675 in the provided [sample](https://github.com/jsxc/jsxc/issues/353#issuecomment-366457031).
 
