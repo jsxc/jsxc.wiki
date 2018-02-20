@@ -70,3 +70,12 @@ Don't worry about all the settings on this page, they can be left to default, al
 **# Step 5**
 
 **Very important "Setting up the Web.config file with rules for URL ReWrite".**
+
+You can do this two ways either using IIS Manager, expand your website/domain.com and click on the subfolder bosh or http-bind wtv you decided to name it, and using the GUI to create the reverse proxy url rewrite.
+
+![URL-ReWrite-Location](https://s25.postimg.org/45tfebw73/urwl-rewrite-location.png)
+
+Or just creating a text file using notepad and saving it in your bosh or http-bind folder calling Web and saving it as a config file not a txt file making it be "Web.config".
+
+I used the GUI to make the server variables needed for this ReWrite to work, and used notepad to actually write the config file provided by @skyfox675 in the provided [https://github.com/jsxc/jsxc/issues/353#issuecomment-366457031](sample).
+
