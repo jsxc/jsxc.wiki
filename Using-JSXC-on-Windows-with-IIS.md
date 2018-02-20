@@ -147,3 +147,11 @@ And you are done and things should be working??? lol I hope.
 ***
 
 There are lots of other details I did not go into, because I'm not here to teach you to install windows, IIS, php, or other, if you are at the level of I want to use JSXC on your webserver, I assume you already know many things about the technology you are using to install, configure, and test.
+
+My setup is actually very different from the tutorial, because I had to setup hMailServer, RoundCube Webmail, Git, Composer, RC Plugins, and etc.
+
+I use hMailServer as the authentication to RoundCube Webmail, and created a duplicate domain in my ejjaberd server install with the same duplicated usernames.
+
+That way I hit my webmail site login, get authenticated by the mail server for user accounts, at the same time it uses the username, domain, and password to login and use JSXC that passes that info on to the ejjaberd server that allows the chat client to login. So there are a few layers more on mine and to get all that stuff working but it should not affect you much.
+
+Thank you.
