@@ -91,7 +91,7 @@ You need to create some server variables:
 
 ![Server-Variables](https://s25.postimg.org/ic969n733/server-variables.png)
 
-So now travel to Windows File Explorer to "C:\www\domain.com\http-bind" or C:\www\domain.com\bosh" and create a web.config file if there is none. You can use notepad these files are just text files in the end. Put this text in your new config file, if there was one already created just add this into it by modifying what IIS generated. I hope you know what config files are and how to use them they end up just being xml being just text lol. Don't forget to edit the host variable to be your domain, in the example I have it set to domain.com on the inboundrule, and for the outboundrule there is a "/(http-bind)" you could do "/(bosh)"if you wanted.
+So now travel to Windows File Explorer to "C:\www\domain.com\http-bind" or C:\www\domain.com\bosh" and create a web.config file if there is none. You can use notepad these files are just text files in the end. Put this text in your new config file, if there was one already created just add this into it by modifying what IIS generated. I hope you know what config files are and how to use them they end up just being xml being just text lol. Don't forget to edit the host variable to be your domain, in the example I have it set to domain.com on the inboundrule, and for the outboundrule there is a "/(http-bind)" you could do "/(bosh)" if you wanted, same goes for the localhost:5280 section.
 
 ```
 <!-- THANKS TO @skyfox675 for providing a sample -->
