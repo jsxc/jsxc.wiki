@@ -5,7 +5,7 @@
   - increase version number
   - run `grunt build:release`
   - create signed commit `git add build/ && git commit -a -S`
-  - sign build package `gpg --detach-sign archive/BUILD`
+  - sign build package `gpg --detach-sign archives/BUILD`
 - update documentation
   - wiki
   - website
