@@ -11,14 +11,14 @@ These settings can be found under `Sharing` section in the admin settings of Nex
 This feature is currently disabled
 ```
 
-# Enable
+## Enable
 Run 
 ```
  $ php occ ojsxc:server_sharing --enable 
 Successfully enabled.
 ```
 
-# Disable
+## Disable
 ```
  $ php occ ojsxc:server_sharing --disable
 Successfully disabled.
