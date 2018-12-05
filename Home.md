@@ -21,10 +21,11 @@ Below is a more technical in-depth discussion targeted at experts.
 - [File transfer](File-transfer)
 - [Screen sharing](Screen-sharing)
 
-## Owncloud / Nextcloud
+## Nextcloud
 - [Installation](https://github.com/jsxc/xmpp-cloud-auth/wiki)
 - [Debugging with Owncloud/Nextcloud](Owncloud-Debugging)
 - [External API](External-Cloud-API)
+- [Restrict chatting (internal backend)](https://github.com/jsxc/jsxc/wiki/Restrict-chatting-(Nextcloud-internal))
 
 ## SOGo
 - [Install sjsxc (SOGo)](Install-sjsxc-(SOGo))
