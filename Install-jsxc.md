@@ -24,8 +24,9 @@ Now include all these files in your template:
 ```
 <!-- Javascript -->
 
-<script src="jsxc.example/jsxc/lib/jquery.min.js"></script>
-<script src="jsxc.example/jsxc/lib/jquery.ui.min.js"></script>
+<script src="//code.jquery.com/jquery-3.3.1.min.js"></script>
+<script src="//code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
+
 <script src="jsxc.example/jsxc/lib/jquery.slimscroll.js"></script>
 <script src="jsxc.example/jsxc/lib/jquery.fullscreen.js"></script>
 
