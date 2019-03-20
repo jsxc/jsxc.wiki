@@ -7,7 +7,8 @@ Obviously you need a running [web server](http://www.webdevelopersnotes.com/host
 2. Download and extract [jsxc](https://github.com/jsxc/jsxc/releases) to a folder of your choice (e.g. jsxc.example)
 3. Create two folders in your directory <code>css</code> and <code>js</code>
 4. Create a file in each folder: <code>jsxc.example.css</code> in <code>css</code> and <code>jsxc.example.js</code> in <code>js</code>
-5. Adjust permissions
+5. Download [jQuery] and [jQuery UI]
+6. Adjust permissions
 
 Your folder structure should now look like:
 
@@ -19,13 +20,13 @@ Your folder structure should now look like:
             - jsxc.example.js
 
 ## 1 Include
-Now include all these files in your template:
+Now include all these files in your template and make sure [jQuery] and [jQuery UI] are loaded as well:
+
+[jQuery]: https://jquery.com
+[jQuery UI]: https://jqueryui.com
 
 ```
 <!-- Javascript -->
-
-<script src="//code.jquery.com/jquery-3.3.1.min.js"></script>
-<script src="//code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
 
 <script src="jsxc.example/jsxc/lib/jquery.slimscroll.js"></script>
 <script src="jsxc.example/jsxc/lib/jquery.fullscreen.js"></script>
@@ -36,7 +37,6 @@ Now include all these files in your template:
 <script src="jsxc.example/js/jsxc.example.js"></script>
 
 <!-- Stylesheets -->
-<link href="jsxc.example/jsxc/css/jquery-ui.min.css" media="all" rel="stylesheet" type="text/css" />
 <link href="jsxc.example/jsxc/css/jsxc.css" media="all" rel="stylesheet" type="text/css" />
 
 <link href="jsxc.example/css/jsxc.example.css" media="all" rel="stylesheet" type="text/css" />
