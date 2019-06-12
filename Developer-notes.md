@@ -17,17 +17,17 @@ git clone https://github.com/jsxc/jsxc.sogo.git
 git clone https://github.com/jsxc/jsxc.ilias.git
 ```
 
-### Install npm and grunt
-We use [npm](https://www.npmjs.com/) and [grunt](http://gruntjs.com/) to concatenate, convert, and validate our source files.
+### To build
+We use [npm](https://www.npmjs.com/) and [webpack](https://webpack.js.org/) to concatenate, convert, and validate our source files.
 
-These build steps have been tested on Ubuntu 16.04 LTS and Ubuntu 17.04.
+To build install `npm` then in the jsxc main directory:
+
 ```
-sudo apt install python-software-properties nodejs nodejs-legacy npm ruby
-sudo npm install -g grunt bower
-sudo gem install scss_lint
+npm install
+webpack --config webpack.config.json --mode=production
 ```
 
-To build the project, just run `make` in its top-level directory.
+Once this is done, a directory called `dist` will be created and in that contains the bundled JavaScript and CSS.
 
 <a name="pre-commit"></a>
 To prevent syntax errors and bad code style, install our git pre-commit hook:
