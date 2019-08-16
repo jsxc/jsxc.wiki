@@ -53,9 +53,12 @@ Apache:
 
         <Location /upload/>
            # Allow cross site requests
-           Header always set Access-Control-Allow-Origin "*"
-           Header always set Access-Control-Allow-Headers "Content-Type"
-           Header always set Access-Control-Allow-Methods "OPTIONS, PUT, GET"
+           Header onsuccess unset Access-Control-Allow-Origin 
+           Header always set Access-Control-Allow-Origin "*" 
+           Header onsuccess unset Access-Control-Allow-Headers 
+           Header always set Access-Control-Allow-Headers "Content-Type" 
+           Header onsuccess unset Access-Control-Allow-Methods 
+           Header always set Access-Control-Allow-Methods "OPTIONS, PUT, GET" 
 
            RewriteEngine On
 
