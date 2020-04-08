@@ -2,6 +2,20 @@
 
 :warning: Please see https://jsxc.readthedocs.org for the latest documentation. This wiki will be closed soon.
 
+***
+
+.
+
+.
+
+.
+
+.
+
+.
+
+.
+
 If you are interested in having a quick set-up:
 - [Streamlined setup for Debian *Stretch*, e.g. on a Raspberry Pi: Nextcloud+JSXC+ejabberd](https://github.com/jsxc/xmpp-cloud-auth/wiki/raspberry-pi-en)
 - [Detailed setup for Nextcloud+JSXC+(ejabberd or Prosody)](https://github.com/jsxc/xmpp-cloud-auth/wiki)
